@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.notes-venv/
+local-demo-feed/
+output/
+work/
+dist/
+macOS/WordOriginsCore/.build/
+macOS/WordOriginsCore/.swiftpm/
+macOS/WordOriginsApp/build/
+macOS/WordOriginsApp/DerivedData/
+*.xcuserdata/

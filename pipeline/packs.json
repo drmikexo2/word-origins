@@ -1,0 +1,395 @@
+{
+  "bundleIdPrefix": "app.wordorigins.dict",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseName": "CC BY-SA 4.0",
+  "attribution": "Adapted from English Wiktionary contributors via Kaikki.org.",
+  "packs": [
+    {
+      "id": "en",
+      "name": "English",
+      "nativeName": "English",
+      "subtitle": "Includes Middle English, Old English & Scots",
+      "category": "modern",
+      "starterRank": 1,
+      "localePrefixes": ["en"],
+      "codes": ["en", "enm", "ang", "sco"],
+      "primaryCodes": ["en"],
+      "includedNames": ["English", "Middle English", "Old English", "Scots"],
+      "sampleWords": ["limit", "etymology", "serendipity"],
+      "companionHints": {
+        "la": "Classical & scholarly vocabulary",
+        "fr": "Norman & French loanwords",
+        "grc": "Scientific & classical Greek roots",
+        "proto": "Proto-Germanic & Proto-Indo-European roots",
+        "nordic": "Old Norse Viking-era vocabulary",
+        "de": "Germanic cognates & loanwords",
+        "nl": "Maritime & trade loanwords"
+      }
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "subtitle": "Includes Old Spanish",
+      "category": "modern",
+      "starterRank": 2,
+      "localePrefixes": ["es"],
+      "codes": ["es", "osp"],
+      "primaryCodes": ["es"],
+      "includedNames": ["Spanish", "Old Spanish"],
+      "sampleWords": ["chocolate", "interceder", "ojalá"],
+      "companionHints": {
+        "la": "Latin roots of the Spanish lexicon",
+        "ar": "Arabic & Andalusian Arabic loanwords",
+        "americas": "Nahuatl, Quechua & Taíno loanwords",
+        "fr": "French & Old French borrowings",
+        "grc": "Ancient Greek learned terms",
+        "eu-ca": "Basque & Catalan Iberian influences",
+        "it": "Italian artistic & musical borrowings",
+        "proto": "Proto-Indo-European & Proto-Italic roots"
+      }
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "subtitle": "Includes Old Japanese",
+      "category": "modern",
+      "starterRank": 3,
+      "localePrefixes": ["ja"],
+      "codes": ["ja", "ojp"],
+      "primaryCodes": [],
+      "includedNames": ["Japanese", "Old Japanese"],
+      "sampleWords": ["天ぷら", "電話", "漢字"],
+      "companionHints": {
+        "zh": "Sino-Japanese (kango) roots & kanji origins",
+        "en": "Modern loanwords (gairaigo)",
+        "proto": "Proto-Japonic & ancestral roots",
+        "sa": "Buddhist & classical Sanskrit terms",
+        "nl": "Edo-period rangaku loanwords",
+        "pt": "Early trade loanwords (tempura, pan)",
+        "de": "Academic & medical loanwords",
+        "ko": "Historical Korean & Peninsular contacts"
+      }
+    },
+    {
+      "id": "zh",
+      "name": "Chinese",
+      "nativeName": "中文",
+      "subtitle": "Includes Mandarin, Middle & Old Chinese, Cantonese",
+      "category": "modern",
+      "starterRank": 5,
+      "localePrefixes": ["zh", "cmn", "yue"],
+      "codes": ["zh", "cmn", "ltc", "och", "yue"],
+      "primaryCodes": [],
+      "includedNames": ["Chinese", "Mandarin", "Middle Chinese", "Old Chinese", "Cantonese"],
+      "sampleWords": ["電話", "漢字", "茶"],
+      "companionHints": {
+        "ja": "Wasei-kango & Japanese-coined modern terms",
+        "sa": "Buddhist scripture borrowings",
+        "proto": "Proto-Sino-Tibetan reconstructions",
+        "en": "Modern English borrowings"
+      }
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "subtitle": "Includes Middle French, Old French & Anglo-Norman",
+      "category": "modern",
+      "starterRank": 4,
+      "localePrefixes": ["fr"],
+      "codes": ["fr", "frm", "fro"],
+      "primaryCodes": [],
+      "includedNames": ["French", "Middle French", "Old French"],
+      "sampleWords": ["limite", "château", "boulevard"],
+      "companionHints": {
+        "la": "Latin & Vulgar Latin ancestry",
+        "de": "Frankish & Germanic influences",
+        "grc": "Ancient Greek scholarly roots",
+        "it": "Renaissance Italian borrowings",
+        "en": "English borrowings & Anglo-Norman links",
+        "proto": "Proto-Indo-European & Proto-Germanic roots"
+      }
+    },
+    {
+      "id": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "subtitle": "Includes Middle & Old High German",
+      "category": "modern",
+      "starterRank": 7,
+      "localePrefixes": ["de"],
+      "codes": ["de", "gmh", "goh"],
+      "primaryCodes": [],
+      "includedNames": ["German", "Middle High German", "Old High German"],
+      "sampleWords": ["Wanderlust", "Fenster", "Kindergarten"],
+      "companionHints": {
+        "proto": "Proto-Germanic & Proto-Indo-European roots",
+        "la": "Latin ecclesiastical & scholarly borrowings",
+        "fr": "French cultural & diplomatic loanwords",
+        "grc": "Ancient Greek academic vocabulary",
+        "en": "West Germanic cognates & modern loans",
+        "nl": "Low Countries & Dutch cognates"
+      }
+    },
+    {
+      "id": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "subtitle": "Italian word origins & definitions",
+      "category": "modern",
+      "starterRank": 8,
+      "localePrefixes": ["it"],
+      "codes": ["it"],
+      "primaryCodes": [],
+      "includedNames": ["Italian"],
+      "sampleWords": ["intercedere", "piano", "ciao"],
+      "companionHints": {
+        "la": "Direct Latin descent",
+        "grc": "Ancient Greek & Byzantine vocabulary",
+        "fr": "Old French & Gallo-Romance influences",
+        "ar": "Mediterranean Arabic trade terms",
+        "de": "Lombardic & Germanic influences"
+      }
+    },
+    {
+      "id": "pt",
+      "name": "Portuguese",
+      "nativeName": "Português",
+      "subtitle": "Includes Old Galician-Portuguese",
+      "category": "modern",
+      "starterRank": 9,
+      "localePrefixes": ["pt"],
+      "codes": ["pt", "roa-opt"],
+      "primaryCodes": [],
+      "includedNames": ["Portuguese", "Old Galician-Portuguese"],
+      "sampleWords": ["saudade", "têmpora", "pão"],
+      "companionHints": {
+        "la": "Latin ancestral vocabulary",
+        "ar": "Arabic Iberian loanwords",
+        "es": "Iberian Romance cognates",
+        "fr": "French borrowings",
+        "grc": "Ancient Greek learned terms"
+      }
+    },
+    {
+      "id": "nl",
+      "name": "Dutch",
+      "nativeName": "Nederlands",
+      "subtitle": "Includes Middle Dutch",
+      "category": "modern",
+      "localePrefixes": ["nl"],
+      "codes": ["nl", "dum"],
+      "primaryCodes": [],
+      "includedNames": ["Dutch", "Middle Dutch"],
+      "sampleWords": ["bier", "landschap", "koffie"],
+      "companionHints": {
+        "proto": "Proto-Germanic & Proto-Indo-European roots",
+        "fr": "French & Old French loanwords",
+        "la": "Latin roots",
+        "de": "Germanic cognates",
+        "en": "Shared West Germanic & maritime roots"
+      }
+    },
+    {
+      "id": "la",
+      "name": "Latin",
+      "nativeName": "Latīna",
+      "subtitle": "Classical, Late & Medieval Latin",
+      "category": "classical",
+      "starterRank": 6,
+      "localePrefixes": ["la"],
+      "codes": ["la"],
+      "primaryCodes": [],
+      "includedNames": ["Latin"],
+      "sampleWords": ["limes", "intercedo", "origo"],
+      "companionHints": {
+        "proto": "Proto-Italic & Proto-Indo-European origins",
+        "grc": "Ancient Greek borrowings into Latin",
+        "en": "English descendants & cognates",
+        "es": "Spanish descendants",
+        "fr": "French descendants",
+        "it": "Italian descendants"
+      }
+    },
+    {
+      "id": "grc",
+      "name": "Greek & Ancient Greek",
+      "nativeName": "Ἑλληνική",
+      "subtitle": "Ancient Greek & Modern Greek",
+      "category": "classical",
+      "starterRank": 10,
+      "localePrefixes": ["el", "grc"],
+      "codes": ["grc", "el"],
+      "primaryCodes": [],
+      "includedNames": ["Ancient Greek", "Greek"],
+      "sampleWords": ["ἐτυμολογία", "λόγος", "κόσμος"],
+      "companionHints": {
+        "proto": "Proto-Hellenic & Proto-Indo-European roots",
+        "la": "Classical Latin loans & calques",
+        "en": "English scientific & scholarly derivatives"
+      }
+    },
+    {
+      "id": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "subtitle": "Includes Andalusian Arabic",
+      "category": "modern",
+      "starterRank": 11,
+      "localePrefixes": ["ar"],
+      "codes": ["ar", "xaa"],
+      "primaryCodes": [],
+      "includedNames": ["Arabic", "Andalusian Arabic"],
+      "sampleWords": ["الجبر", "قهوة", "سكر"],
+      "companionHints": {
+        "proto": "Proto-Semitic roots",
+        "es": "Iberian & Spanish borrowings",
+        "grc": "Classical Greek philosophical & scientific links",
+        "en": "Arabic loanwords in English"
+      }
+    },
+    {
+      "id": "sa",
+      "name": "Sanskrit & Pali",
+      "nativeName": "संस्कृतम्",
+      "subtitle": "Classical Sanskrit & Pali Buddhist terms",
+      "category": "classical",
+      "starterRank": 12,
+      "localePrefixes": ["sa", "pi"],
+      "codes": ["sa", "pi"],
+      "primaryCodes": [],
+      "includedNames": ["Sanskrit", "Pali"],
+      "sampleWords": ["धर्म", "ध्यान", "निर्वाण"],
+      "companionHints": {
+        "proto": "Proto-Indo-European roots",
+        "ja": "Buddhist terms transmitted to Japanese",
+        "zh": "Buddhist terms translated into Chinese",
+        "en": "English borrowings & Indo-European cognates"
+      }
+    },
+    {
+      "id": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "subtitle": "Includes Old East Slavic",
+      "category": "modern",
+      "starterRank": 13,
+      "localePrefixes": ["ru"],
+      "codes": ["ru", "orv"],
+      "primaryCodes": [],
+      "includedNames": ["Russian", "Old East Slavic"],
+      "sampleWords": ["спутник", "космос", "царь"],
+      "companionHints": {
+        "proto": "Proto-Slavic & Proto-Indo-European roots",
+        "grc": "Byzantine Greek & Church Slavonic vocabulary",
+        "fr": "French imperial-era loanwords",
+        "de": "German technical & craft borrowings",
+        "la": "Latin academic terms"
+      }
+    },
+    {
+      "id": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "subtitle": "Includes Middle Korean",
+      "category": "modern",
+      "starterRank": 14,
+      "localePrefixes": ["ko"],
+      "codes": ["ko", "okm"],
+      "primaryCodes": [],
+      "includedNames": ["Korean", "Middle Korean"],
+      "sampleWords": ["한글", "전화", "김치"],
+      "companionHints": {
+        "zh": "Sino-Korean (hanja) roots",
+        "ja": "Modern Japanese borrowings & shared vocabulary",
+        "en": "Modern English loanwords",
+        "sa": "Buddhist terms"
+      }
+    },
+    {
+      "id": "nordic",
+      "name": "Old Norse & Nordic",
+      "nativeName": "Norrœnt",
+      "subtitle": "Old Norse, Icelandic, Swedish, Danish & Norwegian",
+      "category": "regional",
+      "starterRank": 15,
+      "localePrefixes": ["is", "sv", "da", "nb", "nn", "no"],
+      "codes": ["non", "is", "sv", "da", "nb", "nn"],
+      "primaryCodes": [],
+      "includedNames": ["Old Norse", "Icelandic", "Swedish", "Danish", "Norwegian Bokmål", "Norwegian Nynorsk"],
+      "sampleWords": ["víkingr", "vindauga", "fjord"],
+      "companionHints": {
+        "proto": "Proto-Germanic & Proto-Indo-European roots",
+        "en": "Old English & Viking-era cognates",
+        "de": "Low German & Hanseatic loanwords",
+        "la": "Latin ecclesiastical terms"
+      }
+    },
+    {
+      "id": "eu-ca",
+      "name": "Catalan & Basque",
+      "nativeName": "Català · Euskara",
+      "subtitle": "Catalan & Basque word origins",
+      "category": "regional",
+      "starterRank": 16,
+      "localePrefixes": ["ca", "eu"],
+      "codes": ["ca", "eu"],
+      "primaryCodes": [],
+      "includedNames": ["Catalan", "Basque"],
+      "sampleWords": ["esquerra", "barretina", "etxe"],
+      "companionHints": {
+        "la": "Latin roots of Catalan & Basque loanwords",
+        "es": "Iberian & Spanish cross-borrowings",
+        "fr": "Occitan & French contacts",
+        "ar": "Arabic Iberian vocabulary"
+      }
+    },
+    {
+      "id": "americas",
+      "name": "Indigenous Americas",
+      "nativeName": "Nāhuatl · Runa Simi · Taíno",
+      "subtitle": "Classical & regional Nahuatl, Quechua varieties & Taíno",
+      "category": "regional",
+      "starterRank": 17,
+      "localePrefixes": ["nah", "nci", "qu"],
+      "codes": ["nci", "qu", "tnq"],
+      "varietyPattern": "\\b(?:Nahuatl|Quechua)\\b",
+      "primaryCodes": [],
+      "includedNames": ["Classical Nahuatl", "Nahuatl varieties", "Quechua", "Quechua varieties", "Taíno"],
+      "sampleWords": ["chocolatl", "tomatl", "hamaka"],
+      "companionHints": {
+        "es": "Spanish words borrowed across the Americas",
+        "en": "English words of Nahuatl, Quechua & Taíno origin"
+      }
+    },
+    {
+      "id": "proto",
+      "name": "Proto-Languages",
+      "nativeName": "*Reconstructed Roots",
+      "subtitle": "Proto-Indo-European, Proto-Germanic, Proto-Japonic, Proto-Semitic & more",
+      "category": "proto",
+      "starterRank": 18,
+      "localePrefixes": [],
+      "codes": [
+        "ine-pro", "gem-pro", "itc-pro", "grk-pro", "cel-pro",
+        "sla-pro", "sem-pro", "jpx-pro", "sit-pro"
+      ],
+      "primaryCodes": [],
+      "includedNames": [
+        "Proto-Indo-European", "Proto-Germanic", "Proto-Italic",
+        "Proto-Hellenic", "Proto-Celtic", "Proto-Slavic",
+        "Proto-Semitic", "Proto-Japonic", "Proto-Sino-Tibetan"
+      ],
+      "sampleWords": ["wódr̥", "bʰer-", "h₂eḱ-"],
+      "companionHints": {
+        "la": "Latin reflexes of Proto-Indo-European",
+        "grc": "Ancient Greek reflexes",
+        "sa": "Sanskrit reflexes",
+        "en": "Old English & Germanic reflexes",
+        "ja": "Old Japanese & Proto-Japonic reflexes"
+      }
+    }
+  ]
+}

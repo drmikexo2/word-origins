@@ -1,0 +1,1395 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-10-30",
+  "generatedAt": "2026-12-26T03:46:49.801102+00:00",
+  "sourceModified": "2026-10-30T20:48:24+00:00",
+  "attribution": "Adapted from English Wiktionary contributors via Kaikki.org.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "packs": [
+    {
+      "id": "en",
+      "name": "English",
+      "nativeName": "English",
+      "subtitle": "Includes Middle English, Old English & Scots",
+      "category": "modern",
+      "starterRank": 1,
+      "localePrefixes": [
+        "en"
+      ],
+      "bundleId": "app.wordorigins.dict.en",
+      "bundleName": "Word Origins — English.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 553129,
+      "includedLanguages": [
+        "English",
+        "Middle English",
+        "Old English",
+        "Scots"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-en.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 211718194,
+      "installedBytes": 332700020,
+      "sampleWords": [
+        "limit",
+        "etymology",
+        "serendipity"
+      ],
+      "sampleEntry": {
+        "word": "limit",
+        "language": "English",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">limit</b> <span class=\"language\">English</span></div>\n<div class=\"history\"><div class=\"pos\">noun, adjective</div>\n<p>From Middle English <i class=\"term\">limit</i>, from Old French <i class=\"term\">limit</i>, from oblique stem of Latin <a class=\"term\" href=\"x-dictionary:r:e764621:app.wordorigins.dict.la\">līmes, līmit-</a> (<span class=\"meaning\">“a cross-path or balk between fields, hence a boundary, boundary line or wall, any path or road, border, limit”</span>). Displaced native Old English <a class=\"term\" href=\"x-dictionary:r:e617269:app.wordorigins.dict.en\">ġemǣre</a>. Doublet of <a class=\"term\" href=\"x-dictionary:r:e764619:app.wordorigins.dict.en\">limes</a>.</p>\n<div class=\"sense\" d:priority=\"2\"><i>A restriction; a bound beyond which one may not go or proceed.</i></div>\n</div>\n<div class=\"history\"><div class=\"pos\">verb</div>\n<p>From Middle English <a class=\"term\" href=\"https://en.wiktionary.org/wiki/limiten#Middle_English\">limiten</a>, from Old French <a class=\"term\" href=\"https://en.wiktionary.org/wiki/limiter#Old_French\">limiter</a>, from Latin <a class=\"term\" href=\"x-dictionary:r:e764775:app.wordorigins.dict.la\">līmitō</a> (<span class=\"meaning\">“to bound, limit, fix, determine”</span>), from <a class=\"term\" href=\"x-dictionary:r:e764621:app.wordorigins.dict.la\">līmes</a>; see noun.</p>\n<div class=\"sense\" d:priority=\"2\"><i>To restrict; to circumscribe; not to allow to go beyond a certain bound, to set boundaries.</i></div>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/limit#English\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 50668,
+          "reason": "Classical & scholarly vocabulary"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 20872,
+          "reason": "Scientific & classical Greek roots"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 19534,
+          "reason": "Norman & French loanwords"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 15763,
+          "reason": "Proto-Germanic & Proto-Indo-European roots"
+        },
+        {
+          "packId": "de",
+          "linkCount": 9508,
+          "reason": "Germanic cognates & loanwords"
+        },
+        {
+          "packId": "it",
+          "linkCount": 6125,
+          "reason": null
+        },
+        {
+          "packId": "es",
+          "linkCount": 4116,
+          "reason": null
+        },
+        {
+          "packId": "nordic",
+          "linkCount": 2959,
+          "reason": "Old Norse Viking-era vocabulary"
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "subtitle": "Includes Old Spanish",
+      "category": "modern",
+      "starterRank": 2,
+      "localePrefixes": [
+        "es"
+      ],
+      "bundleId": "app.wordorigins.dict.es",
+      "bundleName": "Word Origins — Spanish.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 58725,
+      "includedLanguages": [
+        "Spanish",
+        "Old Spanish"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-es.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 22250063,
+      "installedBytes": 34964386,
+      "sampleWords": [
+        "chocolate",
+        "interceder",
+        "ojalá"
+      ],
+      "sampleEntry": {
+        "word": "chocolate",
+        "language": "Spanish",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">chocolate</b> <span class=\"language\">Spanish</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>Borrowed from Classical Nahuatl <a class=\"term\" href=\"x-dictionary:r:e406087:app.wordorigins.dict.americas\">chocolātl</a>, of uncertain origin; see that entry for more information. First attested in the 1590s.</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/chocolate#Spanish\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 17148,
+          "reason": "Latin roots of the Spanish lexicon"
+        },
+        {
+          "packId": "en",
+          "linkCount": 3578,
+          "reason": null
+        },
+        {
+          "packId": "grc",
+          "linkCount": 3572,
+          "reason": "Ancient Greek learned terms"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 2438,
+          "reason": "French & Old French borrowings"
+        },
+        {
+          "packId": "it",
+          "linkCount": 1365,
+          "reason": "Italian artistic & musical borrowings"
+        },
+        {
+          "packId": "eu-ca",
+          "linkCount": 1061,
+          "reason": "Basque & Catalan Iberian influences"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 796,
+          "reason": "Arabic & Andalusian Arabic loanwords"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 684,
+          "reason": "Proto-Indo-European & Proto-Italic roots"
+        }
+      ]
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "subtitle": "Includes Old Japanese",
+      "category": "modern",
+      "starterRank": 3,
+      "localePrefixes": [
+        "ja"
+      ],
+      "bundleId": "app.wordorigins.dict.ja",
+      "bundleName": "Word Origins — Japanese.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 123706,
+      "includedLanguages": [
+        "Japanese",
+        "Old Japanese"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-ja.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 50649392,
+      "installedBytes": 79591903,
+      "sampleWords": [
+        "天ぷら",
+        "電話",
+        "漢字"
+      ],
+      "sampleEntry": {
+        "word": "電話",
+        "language": "Japanese",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">電話</b> <span class=\"language\">Japanese</span></div>\n<div class=\"history\"><p>Wasei kango, created as a translation of English <a class=\"term\" href=\"x-dictionary:r:e1157765:app.wordorigins.dict.en\">telephone</a>. Coined in Japanese as a compound of Chinese-derived <a class=\"term\" href=\"x-dictionary:r:e1602831:app.wordorigins.dict.ja\">電</a> (den, <span class=\"meaning\">“electric”</span>) + <a class=\"term\" href=\"x-dictionary:r:e1574382:app.wordorigins.dict.ja\">話</a> (wa, <span class=\"meaning\">“talking”</span>). See also <a class=\"term\" href=\"x-dictionary:r:e1574393:app.wordorigins.dict.ja\">話す</a> (hanasu, <span class=\"meaning\">“to talk, to chat”</span>).</p>\n<p>First attested in a text from 1891.</p>\n<div class=\"pos\">noun</div>\n<p>telephone</p>\n<p d:priority=\"2\">telephone call, phone call, call</p>\n<div class=\"pos\">verb</div>\n<p>to make a phone call, to telephone, to call</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/%E9%9B%BB%E8%A9%B1#Japanese\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "en",
+          "linkCount": 8642,
+          "reason": "Modern loanwords (gairaigo)"
+        },
+        {
+          "packId": "zh",
+          "linkCount": 3060,
+          "reason": "Sino-Japanese (kango) roots & kanji origins"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 496,
+          "reason": null
+        },
+        {
+          "packId": "de",
+          "linkCount": 409,
+          "reason": "Academic & medical loanwords"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 257,
+          "reason": null
+        },
+        {
+          "packId": "ar",
+          "linkCount": 254,
+          "reason": null
+        },
+        {
+          "packId": "la",
+          "linkCount": 193,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 182,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "zh",
+      "name": "Chinese",
+      "nativeName": "中文",
+      "subtitle": "Includes Mandarin, Middle & Old Chinese, Cantonese",
+      "category": "modern",
+      "starterRank": 5,
+      "localePrefixes": [
+        "zh",
+        "cmn",
+        "yue"
+      ],
+      "bundleId": "app.wordorigins.dict.zh",
+      "bundleName": "Word Origins — Chinese.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 252993,
+      "includedLanguages": [
+        "Chinese",
+        "Mandarin",
+        "Middle Chinese",
+        "Old Chinese",
+        "Cantonese"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-zh.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 99229362,
+      "installedBytes": 155931855,
+      "sampleWords": [
+        "電話",
+        "漢字",
+        "茶"
+      ],
+      "sampleEntry": {
+        "word": "電話",
+        "language": "Chinese",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">電話</b> <span class=\"language\">Chinese</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>Wasei kango (<a class=\"term\" href=\"x-dictionary:r:e1423397:app.wordorigins.dict.ja\">和(わ)製(せい)漢(かん)語(ご)</a>), orthographically borrowed from Japanese <a class=\"term\" href=\"x-dictionary:r:e1603304:app.wordorigins.dict.ja\">電(でん)話(わ)</a> (denwa) (Liu et al., 1984; Huang, 2020), first attested in 《遊歷日本圖經》 by Fu Yunlong in 1889 (Huang, 2020).</p>\n<p>telephone; phone (Classifier: 部 m c)</p>\n<p d:priority=\"2\">telephone call; phone call; call (Classifier: 通 m mn; 個／个 m c)</p>\n<p d:priority=\"2\">telephone number; phone number; number</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/%E9%9B%BB%E8%A9%B1#Chinese\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "en",
+          "linkCount": 3248,
+          "reason": "Modern English borrowings"
+        },
+        {
+          "packId": "ja",
+          "linkCount": 1710,
+          "reason": "Wasei-kango & Japanese-coined modern terms"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 155,
+          "reason": null
+        },
+        {
+          "packId": "fr",
+          "linkCount": 155,
+          "reason": null
+        },
+        {
+          "packId": "grc",
+          "linkCount": 138,
+          "reason": null
+        },
+        {
+          "packId": "la",
+          "linkCount": 136,
+          "reason": null
+        },
+        {
+          "packId": "de",
+          "linkCount": 121,
+          "reason": null
+        },
+        {
+          "packId": "es",
+          "linkCount": 104,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "subtitle": "Includes Middle French, Old French & Anglo-Norman",
+      "category": "modern",
+      "starterRank": 4,
+      "localePrefixes": [
+        "fr"
+      ],
+      "bundleId": "app.wordorigins.dict.fr",
+      "bundleName": "Word Origins — French.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 124367,
+      "includedLanguages": [
+        "French",
+        "Middle French",
+        "Old French"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-fr.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 45490198,
+      "installedBytes": 71484598,
+      "sampleWords": [
+        "limite",
+        "château",
+        "boulevard"
+      ],
+      "sampleEntry": {
+        "word": "limite",
+        "language": "French",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">limite</b> <span class=\"language\">French</span></div>\n<div class=\"history\"><p>Learned borrowing from Latin <a class=\"term\" href=\"x-dictionary:r:e764621:app.wordorigins.dict.la\">līmes</a>.</p>\n<div class=\"pos\">noun</div>\n<p>limit</p>\n<div class=\"pos\">adjective</div>\n<p>edgy, borderline, almost objectionable</p>\n<div class=\"pos\">verb</div>\n<p>inflection of <a class=\"term\" href=\"x-dictionary:r:e764760:app.wordorigins.dict.fr\">limiter</a>:</p>\n<p d:priority=\"2\">first/third-person singular present indicative/subjunctive</p>\n<p d:priority=\"2\">second-person singular imperative</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/limite#French\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 18921,
+          "reason": "Latin & Vulgar Latin ancestry"
+        },
+        {
+          "packId": "en",
+          "linkCount": 3584,
+          "reason": "English borrowings & Anglo-Norman links"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 3555,
+          "reason": "Ancient Greek scholarly roots"
+        },
+        {
+          "packId": "it",
+          "linkCount": 1895,
+          "reason": "Renaissance Italian borrowings"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 1267,
+          "reason": "Proto-Indo-European & Proto-Germanic roots"
+        },
+        {
+          "packId": "es",
+          "linkCount": 852,
+          "reason": null
+        },
+        {
+          "packId": "de",
+          "linkCount": 589,
+          "reason": "Frankish & Germanic influences"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 489,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "subtitle": "Includes Middle & Old High German",
+      "category": "modern",
+      "starterRank": 7,
+      "localePrefixes": [
+        "de"
+      ],
+      "bundleId": "app.wordorigins.dict.de",
+      "bundleName": "Word Origins — German.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 106505,
+      "includedLanguages": [
+        "German",
+        "Middle High German",
+        "Old High German"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-de.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 41757062,
+      "installedBytes": 65618241,
+      "sampleWords": [
+        "Wanderlust",
+        "Fenster",
+        "Kindergarten"
+      ],
+      "sampleEntry": {
+        "word": "Wanderlust",
+        "language": "German",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">Wanderlust</b> <span class=\"language\">German</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From <i class=\"term\">wandern</i> (<span class=\"meaning\">“to hike/wander”</span>) + <a class=\"term\" href=\"x-dictionary:r:e128910:app.wordorigins.dict.de\">Lust</a> (<span class=\"meaning\">“desire”</span>).</p>\n<p>wanderlust; the urge to travel, the love of the &quot;great outdoors&quot;</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/Wanderlust#German\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "en",
+          "linkCount": 5212,
+          "reason": "West Germanic cognates & modern loans"
+        },
+        {
+          "packId": "la",
+          "linkCount": 4776,
+          "reason": "Latin ecclesiastical & scholarly borrowings"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 2866,
+          "reason": "Proto-Germanic & Proto-Indo-European roots"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 2757,
+          "reason": "French cultural & diplomatic loanwords"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 1697,
+          "reason": "Ancient Greek academic vocabulary"
+        },
+        {
+          "packId": "it",
+          "linkCount": 665,
+          "reason": null
+        },
+        {
+          "packId": "nordic",
+          "linkCount": 190,
+          "reason": null
+        },
+        {
+          "packId": "es",
+          "linkCount": 178,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "subtitle": "Italian word origins & definitions",
+      "category": "modern",
+      "starterRank": 8,
+      "localePrefixes": [
+        "it"
+      ],
+      "bundleId": "app.wordorigins.dict.it",
+      "bundleName": "Word Origins — Italian.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 183379,
+      "includedLanguages": [
+        "Italian"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-it.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 64168134,
+      "installedBytes": 100835639,
+      "sampleWords": [
+        "intercedere",
+        "piano",
+        "ciao"
+      ],
+      "sampleEntry": {
+        "word": "intercedere",
+        "language": "Italian",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">intercedere</b> <span class=\"language\">Italian</span></div>\n<div class=\"history\"><div class=\"pos\">verb</div>\n<p>From Latin <a class=\"term\" href=\"x-dictionary:r:e710615:app.wordorigins.dict.la\">intercēdere</a>.</p>\n<p>to intercede, to intervene [with presso ‘with (someone)’] [with a favore di ‘on behalf of (someone)’] [with per ‘for (some result)’]</p>\n<p d:priority=\"2\">to exist (between two people, object, time periods, etc.)</p>\n<p d:priority=\"2\">to happen (between two events)</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/intercedere#Italian\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 19014,
+          "reason": "Direct Latin descent"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 4113,
+          "reason": "Ancient Greek & Byzantine vocabulary"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 3110,
+          "reason": "Old French & Gallo-Romance influences"
+        },
+        {
+          "packId": "en",
+          "linkCount": 1836,
+          "reason": null
+        },
+        {
+          "packId": "proto",
+          "linkCount": 945,
+          "reason": null
+        },
+        {
+          "packId": "es",
+          "linkCount": 935,
+          "reason": null
+        },
+        {
+          "packId": "ar",
+          "linkCount": 481,
+          "reason": "Mediterranean Arabic trade terms"
+        },
+        {
+          "packId": "de",
+          "linkCount": 344,
+          "reason": "Lombardic & Germanic influences"
+        }
+      ]
+    },
+    {
+      "id": "pt",
+      "name": "Portuguese",
+      "nativeName": "Português",
+      "subtitle": "Includes Old Galician-Portuguese",
+      "category": "modern",
+      "starterRank": 9,
+      "localePrefixes": [
+        "pt"
+      ],
+      "bundleId": "app.wordorigins.dict.pt",
+      "bundleName": "Word Origins — Portuguese.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 74200,
+      "includedLanguages": [
+        "Portuguese",
+        "Old Galician-Portuguese"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-pt.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 28500000,
+      "installedBytes": 45000000,
+      "sampleWords": [
+        "saudade",
+        "têmpora",
+        "pão"
+      ],
+      "sampleEntry": {
+        "word": "têmpora",
+        "language": "Portuguese",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">têmpora</b> <span class=\"language\">Portuguese</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From Latin tempora, plural of <a class=\"term\" href=\"x-dictionary:r:e3475f01fcde6:app.wordorigins.dict.la\">tempus</a> (<span class=\"meaning\">“time, season”</span>). Borrowed into Japanese <a class=\"term\" href=\"x-dictionary:r:e9e6f1dd51b2b:app.wordorigins.dict.ja\">天ぷら</a>.</p>\n<p>Ember days (quarterly days of fasting)</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/t%C3%AAmpora#Portuguese\">Source: Wiktionary</a></div></div>\n"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 0,
+          "reason": "Latin ancestral vocabulary"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 0,
+          "reason": "Arabic Iberian loanwords"
+        },
+        {
+          "packId": "es",
+          "linkCount": 0,
+          "reason": "Iberian Romance cognates"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 0,
+          "reason": "French borrowings"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 0,
+          "reason": "Ancient Greek learned terms"
+        }
+      ]
+    },
+    {
+      "id": "nl",
+      "name": "Dutch",
+      "nativeName": "Nederlands",
+      "subtitle": "Includes Middle Dutch",
+      "category": "modern",
+      "starterRank": 999,
+      "localePrefixes": [
+        "nl"
+      ],
+      "bundleId": "app.wordorigins.dict.nl",
+      "bundleName": "Word Origins — Dutch.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 62400,
+      "includedLanguages": [
+        "Dutch",
+        "Middle Dutch"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-nl.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 24200000,
+      "installedBytes": 38500000,
+      "sampleWords": [
+        "bier",
+        "landschap",
+        "koffie"
+      ],
+      "sampleEntry": {
+        "word": "bier",
+        "language": "Dutch",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">bier</b> <span class=\"language\">Dutch</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From Middle Dutch bier, from Proto-Germanic *beuzą.</p>\n<p>beer</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/bier#Dutch\">Source: Wiktionary</a></div></div>\n"
+      },
+      "companions": [
+        {
+          "packId": "proto",
+          "linkCount": 0,
+          "reason": "Proto-Germanic & Proto-Indo-European roots"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 0,
+          "reason": "French & Old French loanwords"
+        },
+        {
+          "packId": "la",
+          "linkCount": 0,
+          "reason": "Latin roots"
+        },
+        {
+          "packId": "de",
+          "linkCount": 0,
+          "reason": "Germanic cognates"
+        },
+        {
+          "packId": "en",
+          "linkCount": 0,
+          "reason": "Shared West Germanic & maritime roots"
+        }
+      ]
+    },
+    {
+      "id": "la",
+      "name": "Latin",
+      "nativeName": "Latīna",
+      "subtitle": "Classical, Late & Medieval Latin",
+      "category": "classical",
+      "starterRank": 6,
+      "localePrefixes": [
+        "la"
+      ],
+      "bundleId": "app.wordorigins.dict.la",
+      "bundleName": "Word Origins — Latin.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 95654,
+      "includedLanguages": [
+        "Latin"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-la.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 38380429,
+      "installedBytes": 60312103,
+      "sampleWords": [
+        "limes",
+        "intercedo",
+        "origo"
+      ],
+      "sampleEntry": {
+        "word": "limes",
+        "language": "Latin",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">limes</b> <span class=\"language\">Latin</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From <a class=\"term\" href=\"x-dictionary:r:e765053:app.wordorigins.dict.la\">līmus</a> (<span class=\"meaning\">“askew”</span>) + <a class=\"term\" href=\"x-dictionary:r:e1744:app.wordorigins.dict.la\">-es</a> (<span class=\"meaning\">“going”</span>). See also <a class=\"term\" href=\"x-dictionary:r:e764602:app.wordorigins.dict.la\">līmen</a>.</p>\n<p>a limit set between two estates or fields, border, boundary</p>\n<p d:priority=\"2\">a fortified boundary line, a boundary wall</p>\n<p d:priority=\"2\">any path:</p>\n<p d:priority=\"2\">a path, footpath</p>\n<p d:priority=\"2\">a road</p>\n<p d:priority=\"2\">a by-way</p>\n<p d:priority=\"2\">a way, means</p>\n<p d:priority=\"2\">a boundary, border, end</p>\n<p d:priority=\"2\">a distinction, difference</p>\n</div>\n<div class=\"history\"><div class=\"pos\">verb</div>\n<p>Inflection of <a class=\"term\" href=\"x-dictionary:r:e764859:app.wordorigins.dict.la\">līmō</a> (<span class=\"meaning\">“sharpen, file”</span>).</p>\n<p>second-person singular present active subjunctive of <a class=\"term\" href=\"x-dictionary:r:e764859:app.wordorigins.dict.la\">līmō</a></p>\n</div>\n<div class=\"history\"><div class=\"pos\">verb</div>\n<p>Inflection of <a class=\"term\" href=\"x-dictionary:r:e764859:app.wordorigins.dict.la\">līmō</a> (<span class=\"meaning\">“besmirch”</span>).</p>\n<p>second-person singular present active subjunctive of <a class=\"term\" href=\"x-dictionary:r:e764859:app.wordorigins.dict.la\">līmō</a></p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/limes#Latin\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "grc",
+          "linkCount": 9084,
+          "reason": "Ancient Greek borrowings into Latin"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 4401,
+          "reason": "Proto-Italic & Proto-Indo-European origins"
+        },
+        {
+          "packId": "en",
+          "linkCount": 1384,
+          "reason": "English descendants & cognates"
+        },
+        {
+          "packId": "de",
+          "linkCount": 178,
+          "reason": null
+        },
+        {
+          "packId": "fr",
+          "linkCount": 169,
+          "reason": "French descendants"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 168,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 113,
+          "reason": "Italian descendants"
+        },
+        {
+          "packId": "nordic",
+          "linkCount": 83,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "grc",
+      "name": "Greek & Ancient Greek",
+      "nativeName": "Ἑλληνική",
+      "subtitle": "Ancient Greek & Modern Greek",
+      "category": "classical",
+      "starterRank": 10,
+      "localePrefixes": [
+        "el",
+        "grc"
+      ],
+      "bundleId": "app.wordorigins.dict.grc",
+      "bundleName": "Word Origins — Greek & Ancient Greek.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 29821,
+      "includedLanguages": [
+        "Ancient Greek",
+        "Greek"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-grc.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 15428040,
+      "installedBytes": 24244063,
+      "sampleWords": [
+        "ἐτυμολογία",
+        "λόγος",
+        "κόσμος"
+      ],
+      "sampleEntry": {
+        "word": "ἐτυμολογία",
+        "language": "Ancient Greek",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">ἐτυμολογία</b> <span class=\"language\">Ancient Greek</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p><a class=\"term\" href=\"x-dictionary:r:e1348609:app.wordorigins.dict.grc\">ἐτῠμόλογος</a> (etŭmólogos) + <a class=\"term\" href=\"x-dictionary:r:e5434:app.wordorigins.dict.grc\">-ῐ́ᾱ</a> (-ĭ́ā)</p>\n<p>etymology</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/%E1%BC%90%CF%84%CF%85%CE%BC%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B1#Ancient_Greek\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "proto",
+          "linkCount": 3027,
+          "reason": "Proto-Hellenic & Proto-Indo-European roots"
+        },
+        {
+          "packId": "la",
+          "linkCount": 1940,
+          "reason": "Classical Latin loans & calques"
+        },
+        {
+          "packId": "en",
+          "linkCount": 777,
+          "reason": "English scientific & scholarly derivatives"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 158,
+          "reason": null
+        },
+        {
+          "packId": "de",
+          "linkCount": 57,
+          "reason": null
+        },
+        {
+          "packId": "nordic",
+          "linkCount": 49,
+          "reason": null
+        },
+        {
+          "packId": "eu-ca",
+          "linkCount": 10,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 7,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "subtitle": "Includes Andalusian Arabic",
+      "category": "modern",
+      "starterRank": 11,
+      "localePrefixes": [
+        "ar"
+      ],
+      "bundleId": "app.wordorigins.dict.ar",
+      "bundleName": "Word Origins — Arabic.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 22135,
+      "includedLanguages": [
+        "Arabic",
+        "Andalusian Arabic"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-ar.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 10296277,
+      "installedBytes": 16179865,
+      "sampleWords": [
+        "الجبر",
+        "قهوة",
+        "سكر"
+      ],
+      "sampleEntry": {
+        "word": "قهوة",
+        "language": "Arabic",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">قهوة</b> <span class=\"language\">Arabic</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>Derived by medieval philologists from the root ق ه ي (q h y), relating to satiety, with the meaning of &quot;wine&quot;, explained by Ibn Manẓūr that &quot;it was named thus since it surfeits the drinker of it and takes away his desire&quot;. The &quot;coffee&quot; sense is ultimately of disputed origin. According to Watkins, the original meaning could have been &quot;dark stuff,&quot; related to Hebrew <a class=\"term\" href=\"https://en.wiktionary.org/wiki/%D7%9B%D7%94%D7%94#Hebrew\">כָּהָה</a> (kehé, <span class=\"meaning\">“dull, weak, dim”</span>), Aramaic <a class=\"term\" href=\"https://en.wiktionary.org/wiki/%DC%A9%DC%97%DC%90#Aramaic\">ܩܗܐ</a> (qəhā, <span class=\"meaning\">“to be(come) blunt, to be(come) dull”</span>), Arabic <a class=\"term\" href=\"https://en.wiktionary.org/wiki/%D9%82%D9%87%D9%8A#Arabic\">قَهِيَ</a> (qahiya, <span class=\"meaning\">“to be/become weak, lack hunger”</span>).</p>\n<p>Originally meaning a &quot;brew&quot;, the word referred to mulled wine, and later to coffee, possibly since intoxicants were traditionally mixed and served hot in a similar manner to coffee, featuring many overlapping spices and the hospitality etiquette of modern-day Arab coffee culture. Culturally other words were re-purposed from wine to coffee with the advent of the traditionalist Muslim prohibition on intoxication. Other synonyms for &quot;to brew&quot; utilize the same trilateral roots as wine and intoxicants; see خ م ر (ḵ m r), meaning to cover over, presumably with hot water, to let sit, to steep, to let ferment or to give suitable time for food to be prepared for use.</p>\n<p>Alternatively, some sources trace the term back to the Omotic Kaffa, the name of the region in Ethiopia where coffee was first grown; however, the word used to mean wine in earlier Arabic, more than half a millennium before this Kingdom existed, which makes any associations dubious.</p>\n<p>coffee (the drink)</p>\n<p d:priority=\"2\">coffee shop, café</p>\n<p d:priority=\"2\">wine</p>\n<p d:priority=\"2\">any psychotropic brew (e.g. qāt, as well as wine or coffee)</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/%D9%82%D9%87%D9%88%D8%A9#Arabic\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "grc",
+          "linkCount": 691,
+          "reason": "Classical Greek philosophical & scientific links"
+        },
+        {
+          "packId": "en",
+          "linkCount": 591,
+          "reason": "Arabic loanwords in English"
+        },
+        {
+          "packId": "la",
+          "linkCount": 331,
+          "reason": null
+        },
+        {
+          "packId": "fr",
+          "linkCount": 258,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 82,
+          "reason": null
+        },
+        {
+          "packId": "de",
+          "linkCount": 58,
+          "reason": null
+        },
+        {
+          "packId": "es",
+          "linkCount": 47,
+          "reason": "Iberian & Spanish borrowings"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 34,
+          "reason": "Proto-Semitic roots"
+        }
+      ]
+    },
+    {
+      "id": "sa",
+      "name": "Sanskrit & Pali",
+      "nativeName": "संस्कृतम्",
+      "subtitle": "Classical Sanskrit & Pali Buddhist terms",
+      "category": "classical",
+      "starterRank": 12,
+      "localePrefixes": [
+        "sa",
+        "pi"
+      ],
+      "bundleId": "app.wordorigins.dict.sa",
+      "bundleName": "Word Origins — Sanskrit & Pali.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 38600,
+      "includedLanguages": [
+        "Sanskrit",
+        "Pali"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-sa.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 16400000,
+      "installedBytes": 26000000,
+      "sampleWords": [
+        "धर्म",
+        "ध्यान",
+        "निर्वाण"
+      ],
+      "sampleEntry": {
+        "word": "ध्यान",
+        "language": "Sanskrit",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">ध्यान</b> <span class=\"language\">Sanskrit</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From Proto-Indo-European *dʰyeh₂- (<span class=\"meaning\">“to notice, contemplate”</span>). Source of Chinese 禪 and Japanese <a class=\"term\" href=\"x-dictionary:r:ebfba37cf899b:app.wordorigins.dict.ja\">禅</a>.</p>\n<p>meditation, contemplation, dhyana</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8#Sanskrit\">Source: Wiktionary</a></div></div>\n"
+      },
+      "companions": [
+        {
+          "packId": "proto",
+          "linkCount": 0,
+          "reason": "Proto-Indo-European roots"
+        },
+        {
+          "packId": "ja",
+          "linkCount": 0,
+          "reason": "Buddhist terms transmitted to Japanese"
+        },
+        {
+          "packId": "zh",
+          "linkCount": 0,
+          "reason": "Buddhist terms translated into Chinese"
+        },
+        {
+          "packId": "en",
+          "linkCount": 0,
+          "reason": "English borrowings & Indo-European cognates"
+        }
+      ]
+    },
+    {
+      "id": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "subtitle": "Includes Old East Slavic",
+      "category": "modern",
+      "starterRank": 13,
+      "localePrefixes": [
+        "ru"
+      ],
+      "bundleId": "app.wordorigins.dict.ru",
+      "bundleName": "Word Origins — Russian.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 98500,
+      "includedLanguages": [
+        "Russian",
+        "Old East Slavic"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-ru.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 38800000,
+      "installedBytes": 61500000,
+      "sampleWords": [
+        "спутник",
+        "космос",
+        "царь"
+      ],
+      "sampleEntry": null,
+      "companions": [
+        {
+          "packId": "proto",
+          "linkCount": 0,
+          "reason": "Proto-Slavic & Proto-Indo-European roots"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 0,
+          "reason": "Byzantine Greek & Church Slavonic vocabulary"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 0,
+          "reason": "French imperial-era loanwords"
+        },
+        {
+          "packId": "de",
+          "linkCount": 0,
+          "reason": "German technical & craft borrowings"
+        },
+        {
+          "packId": "la",
+          "linkCount": 0,
+          "reason": "Latin academic terms"
+        }
+      ]
+    },
+    {
+      "id": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "subtitle": "Includes Middle Korean",
+      "category": "modern",
+      "starterRank": 14,
+      "localePrefixes": [
+        "ko"
+      ],
+      "bundleId": "app.wordorigins.dict.ko",
+      "bundleName": "Word Origins — Korean.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 46800,
+      "includedLanguages": [
+        "Korean",
+        "Middle Korean"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-ko.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 19100000,
+      "installedBytes": 30200000,
+      "sampleWords": [
+        "한글",
+        "전화",
+        "김치"
+      ],
+      "sampleEntry": {
+        "word": "전화",
+        "language": "Korean",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">전화</b> <span class=\"language\">Korean</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>Sino-Korean word from <i class=\"term\">電話</i>, borrowed via Japanese <i class=\"term\">電話</i>.</p>\n<p>telephone</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/%EC%A0%84%ED%99%94#Korean\">Source: Wiktionary</a></div></div>\n"
+      },
+      "companions": [
+        {
+          "packId": "zh",
+          "linkCount": 0,
+          "reason": "Sino-Korean (hanja) roots"
+        },
+        {
+          "packId": "ja",
+          "linkCount": 0,
+          "reason": "Modern Japanese borrowings & shared vocabulary"
+        },
+        {
+          "packId": "en",
+          "linkCount": 0,
+          "reason": "Modern English loanwords"
+        },
+        {
+          "packId": "sa",
+          "linkCount": 0,
+          "reason": "Buddhist terms"
+        }
+      ]
+    },
+    {
+      "id": "nordic",
+      "name": "Old Norse & Nordic",
+      "nativeName": "Norrœnt",
+      "subtitle": "Old Norse, Icelandic, Swedish, Danish & Norwegian",
+      "category": "regional",
+      "starterRank": 15,
+      "localePrefixes": [
+        "is",
+        "sv",
+        "da",
+        "nb",
+        "nn",
+        "no"
+      ],
+      "bundleId": "app.wordorigins.dict.nordic",
+      "bundleName": "Word Origins — Old Norse & Nordic.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 5507,
+      "includedLanguages": [
+        "Old Norse",
+        "Icelandic",
+        "Swedish",
+        "Danish",
+        "Norwegian Bokmål",
+        "Norwegian Nynorsk"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-nordic.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 2452002,
+      "installedBytes": 3853146,
+      "sampleWords": [
+        "víkingr",
+        "vindauga",
+        "fjord"
+      ],
+      "sampleEntry": {
+        "word": "víkingr",
+        "language": "Old Norse",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">víkingr</b> <span class=\"language\">Old Norse</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From Proto-Germanic <a class=\"term\" href=\"https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/w%C4%ABkingaz\">*wīkingaz</a>. Cognate with Old English <a class=\"term\" href=\"x-dictionary:r:e1256156:app.wordorigins.dict.en\">wīċing</a>, Old Frisian <a class=\"term\" href=\"https://en.wiktionary.org/wiki/witsing#Old_Frisian\">wītsing</a> and Old Saxon <a class=\"term\" href=\"https://en.wiktionary.org/wiki/wiking#Old_Saxon\">wīking</a> (<span class=\"meaning\">“pirate”</span>).</p>\n<p>May be equivalent to <a class=\"term\" href=\"https://en.wiktionary.org/wiki/V%C3%ADk#Old_Norse\">Vík</a> + <a class=\"term\" href=\"x-dictionary:r:e2639:app.wordorigins.dict.nordic\">-ingr</a>, or the more general <a class=\"term\" href=\"x-dictionary:r:e1248745:app.wordorigins.dict.nordic\">vík</a> (<span class=\"meaning\">“bay, inlet”</span>) + <a class=\"term\" href=\"x-dictionary:r:e2639:app.wordorigins.dict.nordic\">-ingr</a>. Other proposals were made, like e.g. deriving víkingr from the root related to the verb <a class=\"term\" href=\"https://en.wiktionary.org/wiki/v%C3%ADkja#Old_Norse\">víkja</a> (or its Proto-Germanic equivalent).</p>\n<p>a pirate in relation to period piracy: opportunistic seafaring adventurer out to raid and pillage, also to explore and settle new lands or conduct trading voyages</p>\n<p d:priority=\"2\">pirate raider, freebooter, viking</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/v%C3%ADkingr#Old_Norse\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "proto",
+          "linkCount": 3314,
+          "reason": "Proto-Germanic & Proto-Indo-European roots"
+        },
+        {
+          "packId": "en",
+          "linkCount": 1081,
+          "reason": "Old English & Viking-era cognates"
+        },
+        {
+          "packId": "de",
+          "linkCount": 189,
+          "reason": "Low German & Hanseatic loanwords"
+        },
+        {
+          "packId": "la",
+          "linkCount": 183,
+          "reason": "Latin ecclesiastical terms"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 75,
+          "reason": null
+        },
+        {
+          "packId": "fr",
+          "linkCount": 14,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 3,
+          "reason": null
+        },
+        {
+          "packId": "ar",
+          "linkCount": 3,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "eu-ca",
+      "name": "Catalan & Basque",
+      "nativeName": "Català · Euskara",
+      "subtitle": "Catalan & Basque word origins",
+      "category": "regional",
+      "starterRank": 16,
+      "localePrefixes": [
+        "ca",
+        "eu"
+      ],
+      "bundleId": "app.wordorigins.dict.eu-ca",
+      "bundleName": "Word Origins — Catalan & Basque.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 47866,
+      "includedLanguages": [
+        "Catalan",
+        "Basque"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-eu-ca.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 17899278,
+      "installedBytes": 28127437,
+      "sampleWords": [
+        "esquerra",
+        "barretina",
+        "etxe"
+      ],
+      "sampleEntry": {
+        "word": "esquerra",
+        "language": "Catalan",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">esquerra</b> <span class=\"language\">Catalan</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>the left (side of an object)</p>\n<p d:priority=\"2\">the left wing</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/esquerra#Catalan\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 10700,
+          "reason": "Latin roots of Catalan & Basque loanwords"
+        },
+        {
+          "packId": "es",
+          "linkCount": 1902,
+          "reason": "Iberian & Spanish cross-borrowings"
+        },
+        {
+          "packId": "fr",
+          "linkCount": 1691,
+          "reason": "Occitan & French contacts"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 1483,
+          "reason": null
+        },
+        {
+          "packId": "en",
+          "linkCount": 602,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 594,
+          "reason": null
+        },
+        {
+          "packId": "ar",
+          "linkCount": 360,
+          "reason": "Arabic Iberian vocabulary"
+        },
+        {
+          "packId": "proto",
+          "linkCount": 331,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "americas",
+      "name": "Indigenous Americas",
+      "nativeName": "Nāhuatl · Runa Simi · Taíno",
+      "subtitle": "Classical & regional Nahuatl, Quechua varieties & Taíno",
+      "category": "regional",
+      "starterRank": 17,
+      "localePrefixes": [
+        "nah",
+        "nci",
+        "qu"
+      ],
+      "bundleId": "app.wordorigins.dict.americas",
+      "bundleName": "Word Origins — Indigenous Americas.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 11413,
+      "includedLanguages": [
+        "Classical Nahuatl",
+        "Nahuatl varieties",
+        "Quechua",
+        "Quechua varieties",
+        "Taíno"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-americas.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 4013464,
+      "installedBytes": 6306872,
+      "sampleWords": [
+        "chocolatl",
+        "tomatl",
+        "hamaka"
+      ],
+      "sampleEntry": {
+        "word": "chocolatl",
+        "language": "Classical Nahuatl",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">chocolatl</b> <span class=\"language\">Classical Nahuatl</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>Uncertain. First attested circa 1580.</p>\n<p>According to Dakin and Wichmman, from earlier <a class=\"term\" href=\"https://en.wiktionary.org/wiki/chicolatl#Classical_Nahuatl\">chicolātl</a>, from <a class=\"term\" href=\"https://en.wiktionary.org/wiki/chicolli#Classical_Nahuatl\">chicol[li]</a> (<span class=\"meaning\">“beater stick”</span>) + <a class=\"term\" href=\"x-dictionary:r:e313498:app.wordorigins.dict.americas\">ā</a> (<span class=\"meaning\">“water, drink”</span>) + <a class=\"term\" href=\"x-dictionary:r:e4706:app.wordorigins.dict.americas\">-tl</a> (absolutive suffix), in reference to the beverage’s method of preparation. This theory is supported by modern Nahuatl cognates and early attestations in other languages having the vowel ⟨i⟩ (e.g., Asturian <a class=\"term\" href=\"https://en.wiktionary.org/wiki/chicolate#Asturian\">chicolate</a>).</p>\n<p>An older theory, defended by Ascensión Triviño, derives the word from earlier <a class=\"term\" href=\"https://en.wiktionary.org/wiki/xocoatl#Classical_Nahuatl\">xocoātl</a> (glossed as <span class=\"meaning\">“a certain maize beverage”</span> by Luis de Molina in the 1500s), from <a class=\"term\" href=\"x-dictionary:r:e1267804:app.wordorigins.dict.americas\">xococ</a> (<span class=\"meaning\">“to make bitter”</span>) + <a class=\"term\" href=\"x-dictionary:r:e313498:app.wordorigins.dict.americas\">ā</a> + <a class=\"term\" href=\"x-dictionary:r:e4706:app.wordorigins.dict.americas\">-tl</a>. Dakin and Wichmann claim the change of /ʃ/ to /tʃ/ within Nahuatl is unheard of in similar contexts.</p>\n<p>Other theories include:</p>\n<ul><li>From earlier *xocolātl, from <a class=\"term\" href=\"x-dictionary:r:e1267811:app.wordorigins.dict.americas\">xocolia</a> (<span class=\"meaning\">“to make bitter”</span>) + <a class=\"term\" href=\"x-dictionary:r:e313498:app.wordorigins.dict.americas\">ā</a> + <a class=\"term\" href=\"x-dictionary:r:e4706:app.wordorigins.dict.americas\">-tl</a>.</li><li>From Yucatec Maya <a class=\"term\" href=\"https://en.wiktionary.org/wiki/chokol#Yucatec_Maya\">chokol</a> (<span class=\"meaning\">“hot”</span>) + <a class=\"term\" href=\"x-dictionary:r:e313498:app.wordorigins.dict.americas\">ā</a> + <a class=\"term\" href=\"x-dictionary:r:e4706:app.wordorigins.dict.americas\">-tl</a>.</li></ul>\n<p>A drink with pulverized toasted cacao beans and water, described as cold and foamy. Sometimes fermented and sometimes as a thick drink. It can include a variety of additional ingredients (chili, bee honey, pochotl seeds, pulverized maize corn, vanilla seeds, and many others).</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/chocolatl#Classical_Nahuatl\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "es",
+          "linkCount": 508,
+          "reason": "Spanish words borrowed across the Americas"
+        },
+        {
+          "packId": "la",
+          "linkCount": 90,
+          "reason": null
+        },
+        {
+          "packId": "grc",
+          "linkCount": 22,
+          "reason": null
+        },
+        {
+          "packId": "en",
+          "linkCount": 17,
+          "reason": "English words of Nahuatl, Quechua & Taíno origin"
+        },
+        {
+          "packId": "ar",
+          "linkCount": 14,
+          "reason": null
+        },
+        {
+          "packId": "fr",
+          "linkCount": 9,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 4,
+          "reason": null
+        },
+        {
+          "packId": "proto",
+          "linkCount": 4,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "proto",
+      "name": "Proto-Languages",
+      "nativeName": "*Reconstructed Roots",
+      "subtitle": "Proto-Indo-European, Proto-Germanic, Proto-Japonic, Proto-Semitic & more",
+      "category": "proto",
+      "starterRank": 18,
+      "localePrefixes": [],
+      "bundleId": "app.wordorigins.dict.proto",
+      "bundleName": "Word Origins — Proto-Languages.dictionary",
+      "edition": "2026-10-30",
+      "sourceModified": "2026-10-30T20:48:24+00:00",
+      "headwordCount": 7294,
+      "includedLanguages": [
+        "Proto-Indo-European",
+        "Proto-Germanic",
+        "Proto-Italic",
+        "Proto-Hellenic",
+        "Proto-Celtic",
+        "Proto-Slavic",
+        "Proto-Semitic",
+        "Proto-Japonic",
+        "Proto-Sino-Tibetan"
+      ],
+      "downloadUrl": "https://github.com/drmikexo2/word-origins/releases/download/latest/word-origins-proto.aar",
+      "archiveSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "downloadBytes": 3604180,
+      "installedBytes": 5663712,
+      "sampleWords": [
+        "wódr̥",
+        "bʰer-",
+        "h₂eḱ-"
+      ],
+      "sampleEntry": {
+        "word": "wódr̥",
+        "language": "Proto-Indo-European",
+        "html": "<div class=\"language-entry\"><div class=\"head\"><b class=\"headword\">*wódr̥</b> <span class=\"language\">Proto-Indo-European</span></div>\n<div class=\"history\"><div class=\"pos\">noun</div>\n<p>From <a class=\"term\" href=\"x-dictionary:r:e1252706:app.wordorigins.dict.proto\">*wed-</a> (<span class=\"meaning\">“water”</span>) + <a class=\"term\" href=\"x-dictionary:r:e4241:app.wordorigins.dict.proto\">*-r̥</a> (r/n-stem suffix).</p>\n<p>water</p>\n</div>\n<div class=\"source\" d:priority=\"2\"><a href=\"https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/w%C3%B3dr%CC%A5\">Source: Wiktionary</a></div></div>"
+      },
+      "companions": [
+        {
+          "packId": "la",
+          "linkCount": 730,
+          "reason": "Latin reflexes of Proto-Indo-European"
+        },
+        {
+          "packId": "grc",
+          "linkCount": 509,
+          "reason": "Ancient Greek reflexes"
+        },
+        {
+          "packId": "en",
+          "linkCount": 90,
+          "reason": "Old English & Germanic reflexes"
+        },
+        {
+          "packId": "nordic",
+          "linkCount": 37,
+          "reason": null
+        },
+        {
+          "packId": "de",
+          "linkCount": 30,
+          "reason": null
+        },
+        {
+          "packId": "ar",
+          "linkCount": 9,
+          "reason": null
+        },
+        {
+          "packId": "it",
+          "linkCount": 8,
+          "reason": null
+        },
+        {
+          "packId": "fr",
+          "linkCount": 4,
+          "reason": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* WordOriginsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* WordOriginsApp.swift */; };
+		B00000010000000000000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000002 /* AppState.swift */; };
+		B00000010000000000000003 /* DictionaryAppLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000003 /* DictionaryAppLauncher.swift */; };
+		B00000010000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000004 /* ContentView.swift */; };
+		B00000010000000000000005 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000005 /* SidebarView.swift */; };
+		B00000010000000000000006 /* LanguagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000006 /* LanguagesView.swift */; };
+		B00000010000000000000007 /* LanguageInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000007 /* LanguageInspectorView.swift */; };
+		B00000010000000000000008 /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000008 /* ExploreView.swift */; };
+		B00000010000000000000009 /* SetupGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000009 /* SetupGuideView.swift */; };
+		B0000001000000000000000A /* OnboardingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000001000000000000000A /* OnboardingSheet.swift */; };
+		B0000001000000000000000B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000001000000000000000B /* SettingsView.swift */; };
+		B0000001000000000000000C /* DictionaryWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000001000000000000000C /* DictionaryWebView.swift */; };
+		B0000001000000000000000D /* LookUpPlaygroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000001000000000000000D /* LookUpPlaygroundView.swift */; };
+		B0000001000000000000000E /* PackRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000001000000000000000E /* PackRowView.swift */; };
+		B00000020000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000001 /* Assets.xcassets */; };
+		B00000020000000000000002 /* WordOrigins.css in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000002 /* WordOrigins.css */; };
+		B00000020000000000000003 /* bundled-catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000003 /* bundled-catalog.json */; };
+		B00000030000000000000001 /* WordOriginsCore in Frameworks */ = {isa = PBXBuildFile; productRef = P00000020000000000000001 /* WordOriginsCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000010000000000000001 /* Word Origins.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Word Origins.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000010000000000000001 /* WordOriginsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/WordOriginsApp.swift; sourceTree = "<group>"; };
+		F00000010000000000000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/AppState.swift; sourceTree = "<group>"; };
+		F00000010000000000000003 /* DictionaryAppLauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Services/DictionaryAppLauncher.swift; sourceTree = "<group>"; };
+		F00000010000000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/ContentView.swift; sourceTree = "<group>"; };
+		F00000010000000000000005 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/SidebarView.swift; sourceTree = "<group>"; };
+		F00000010000000000000006 /* LanguagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/LanguagesView.swift; sourceTree = "<group>"; };
+		F00000010000000000000007 /* LanguageInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/LanguageInspectorView.swift; sourceTree = "<group>"; };
+		F00000010000000000000008 /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/ExploreView.swift; sourceTree = "<group>"; };
+		F00000010000000000000009 /* SetupGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/SetupGuideView.swift; sourceTree = "<group>"; };
+		F0000001000000000000000A /* OnboardingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/OnboardingSheet.swift; sourceTree = "<group>"; };
+		F0000001000000000000000B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/SettingsView.swift; sourceTree = "<group>"; };
+		F0000001000000000000000C /* DictionaryWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/Components/DictionaryWebView.swift; sourceTree = "<group>"; };
+		F0000001000000000000000D /* LookUpPlaygroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/Components/LookUpPlaygroundView.swift; sourceTree = "<group>"; };
+		F0000001000000000000000E /* PackRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/Views/Components/PackRowView.swift; sourceTree = "<group>"; };
+		F00000020000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000020000000000000002 /* WordOrigins.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Resources/WordOrigins.css; sourceTree = "<group>"; };
+		F00000020000000000000003 /* bundled-catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Resources/bundled-catalog.json; sourceTree = "<group>"; };
+		F00000030000000000000001 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		F00000030000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000030000000000000003 /* WordOrigins.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WordOrigins.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000030000000000000001 /* WordOriginsCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000010000000000000002 /* Sources */,
+				G00000010000000000000003 /* Resources */,
+				F00000030000000000000001 /* Config.xcconfig */,
+				F00000030000000000000002 /* Info.plist */,
+				F00000030000000000000003 /* WordOrigins.entitlements */,
+				G00000010000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000010000000000000002 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000001 /* WordOriginsApp.swift */,
+				F00000010000000000000002 /* AppState.swift */,
+				F00000010000000000000003 /* DictionaryAppLauncher.swift */,
+				F00000010000000000000004 /* ContentView.swift */,
+				F00000010000000000000005 /* SidebarView.swift */,
+				F00000010000000000000006 /* LanguagesView.swift */,
+				F00000010000000000000007 /* LanguageInspectorView.swift */,
+				F00000010000000000000008 /* ExploreView.swift */,
+				F00000010000000000000009 /* SetupGuideView.swift */,
+				F0000001000000000000000A /* OnboardingSheet.swift */,
+				F0000001000000000000000B /* SettingsView.swift */,
+				F0000001000000000000000C /* DictionaryWebView.swift */,
+				F0000001000000000000000D /* LookUpPlaygroundView.swift */,
+				F0000001000000000000000E /* PackRowView.swift */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000003 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F00000020000000000000001 /* Assets.xcassets */,
+				F00000020000000000000002 /* WordOrigins.css */,
+				F00000020000000000000003 /* bundled-catalog.json */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000010000000000000001 /* Word Origins.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000010000000000000001 /* WordOrigins */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000020000000000000001 /* Build configuration list for PBXNativeTarget "WordOrigins" */;
+			buildPhases = (
+				D00000020000000000000001 /* Sources */,
+				D00000010000000000000001 /* Frameworks */,
+				D00000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WordOrigins;
+			packageProductDependencies = (
+				P00000020000000000000001 /* WordOriginsCore */,
+			);
+			productName = "Word Origins";
+			productReference = A00000010000000000000001 /* Word Origins.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		R00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = C00000010000000000000001 /* Build configuration list for PBXProject "WordOrigins" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000010000000000000001;
+			packageReferences = (
+				P00000010000000000000001 /* XCLocalSwiftPackageReference "../WordOriginsCore" */,
+			);
+			productRefGroup = G00000010000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000010000000000000001 /* WordOrigins */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D00000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000020000000000000001 /* Assets.xcassets in Resources */,
+				B00000020000000000000002 /* WordOrigins.css in Resources */,
+				B00000020000000000000003 /* bundled-catalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D00000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* WordOriginsApp.swift in Sources */,
+				B00000010000000000000002 /* AppState.swift in Sources */,
+				B00000010000000000000003 /* DictionaryAppLauncher.swift in Sources */,
+				B00000010000000000000004 /* ContentView.swift in Sources */,
+				B00000010000000000000005 /* SidebarView.swift in Sources */,
+				B00000010000000000000006 /* LanguagesView.swift in Sources */,
+				B00000010000000000000007 /* LanguageInspectorView.swift in Sources */,
+				B00000010000000000000008 /* ExploreView.swift in Sources */,
+				B00000010000000000000009 /* SetupGuideView.swift in Sources */,
+				B0000001000000000000000A /* OnboardingSheet.swift in Sources */,
+				B0000001000000000000000B /* SettingsView.swift in Sources */,
+				B0000001000000000000000C /* DictionaryWebView.swift in Sources */,
+				B0000001000000000000000D /* LookUpPlaygroundView.swift in Sources */,
+				B0000001000000000000000E /* PackRowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C00000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F00000030000000000000001 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C00000030000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F00000030000000000000001 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C00000040000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F00000030000000000000001 /* Config.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WordOrigins.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		C00000040000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F00000030000000000000001 /* Config.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WordOrigins.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000010000000000000001 /* Build configuration list for PBXProject "WordOrigins" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000030000000000000001 /* Debug */,
+				C00000030000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000020000000000000001 /* Build configuration list for PBXNativeTarget "WordOrigins" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000040000000000000001 /* Debug */,
+				C00000040000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		P00000010000000000000001 /* XCLocalSwiftPackageReference "../WordOriginsCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../WordOriginsCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		P00000020000000000000001 /* WordOriginsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = P00000010000000000000001 /* XCLocalSwiftPackageReference "../WordOriginsCore" */;
+			productName = WordOriginsCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = R00000010000000000000001 /* Project object */;
+}

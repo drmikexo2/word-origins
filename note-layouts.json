@@ -1,0 +1,6604 @@
+{
+ "en": {
+  "-ee": {
+   "7a186325a19d022c6f85ab9ef7bc3b29376ea53c6fffe59102f77ad3cec4acb8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "-er": {
+   "ce2dc26ab06ff725f92bc76f49d30ee24f623e62ebccca7481d92a0a4192673c": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "-ing": {
+   "739ca45630a76bff4c2534350818dd4b53d7276592002874e5a6eac8e69c5d1b": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "Eoan": {
+   "b82ffde384f24cac4af844dba1d8553c5784139b5b65b5b3018303e69021f9e5": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "Eskimo": {
+   "826b18bb3c3f9314c4e5c0c19b8243fba71c53b608a60a47852eec7acbcd310b": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "French": {
+   "8fe262d7065d8025e82571e7647ffd2b751cc460f9cddcebec012b6edea01ef0": [
+    [
+     1,
+     5,
+     true
+    ]
+   ]
+  },
+  "Head-Smashed-In Buffalo Jump": {
+   "1e7b9fe590bcd87a9fec3a20042f6cc79af0926558470c26971811d3603e6ca9": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "Hormuz": {
+   "8055f6a15517054b71df69763cb746eba8577b9e1b50a1911f5f21116d8c239a": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "I": {
+   "c50e831f8c940cfb54112a49bcf0be05331ccccd9c9e1abd1052577e191254b0": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "Iroquois": {
+   "3c1d05351daef78ee6fa00f5803666464c7267dd14bbd6ec208b81f9afcdc1d0": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "Joan of Arc": {
+   "4221fa1021b7fffeca82e23133456620eaec8b966ee0c2b3b582131437969fae": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "Merdeka": {
+   "cb41dca3054720a07a156f33cf2d41ca0a450994983f40fb7cfddbe33d9d00da": [
+    [
+     3,
+     4,
+     false
+    ]
+   ]
+  },
+  "Monday": {
+   "1c80627711d9501f20faa800f687725e4f0b4186c2e0f034751c3e8cbf3a6ab0": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "Neptune": {
+   "9ec9b076dcea8fb52e3be27ca4e16df2b8a0d3b798dfbc29b2b0577d1a8572e9": [
+    [
+     6,
+     2,
+     false
+    ]
+   ]
+  },
+  "Ojibwe": {
+   "14ffa79b4687b420db563f48138ca2b02c0575fad7b238bf7253c0659b0aecbb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "Saxon": {
+   "32cd255e633deb422a0d10b36e844a0723cf84f7bd26c93e39739e856186bebb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "Susan B. Anthony": {
+   "67957b2b3f57f91d43e5644d4de51e9fa0e76a3362f79fd2457cd4bd8c63314e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "Ulysses S. Grant": {
+   "3c32ad25cc88113a8433b60aa3fbe00de1e697f61dea22dd062b5cb2bd944136": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "Wednesday": {
+   "5b8a4588e37a70bf0a7a29e84f7aba3d619d5f0772f9bb098da48f46f08e459e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "abate": {
+   "99551e16d45576ed258383158119dff87a8b2d4900d1d862ecd0217688f7ae78": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "abject": {
+   "24120172b5c968a5f5d951fa18e6fbe77d46208d61f021861b8d3f3973449e1f": [
+    [
+     4,
+     3,
+     false
+    ]
+   ]
+  },
+  "abstruse": {
+   "9175e51ed4132b8bc1f8fb652c941f5f883903b76cdc17abe7077dcde61ed359": [
+    [
+     3,
+     6,
+     false
+    ]
+   ]
+  },
+  "achieve": {
+   "94e439779b302f8bf347bd91da5e3fa0271f406453875b6079080f232601ab6e": [
+    [
+     3,
+     5,
+     false
+    ]
+   ]
+  },
+  "acorn": {
+   "84813d58f3f405b9de281378f42c5ce4ec4716045b9ec388b8bdcf22fdbe60ef": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "adjure": {
+   "536fe6a295f7a20415cf9e085721a4fda46bc955d51aef218c61502d71c6550f": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "aeolianite": {
+   "1b1e90149b63864c6031fa75521a4cec64339c609f47ffc83970c53dc67a20cc": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "alcohol": {
+   "8d2623fcb9c04b563129d29411afa592fe1dd78b091cf1c27be323c5979cf7bb": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "alderliefest": {
+   "e371db9636c6622e0e5705d3d0b44251b664500130cde2e6c1b503d4a093a4e7": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "alight": {
+   "87abb2dfbe6967b47840f8d7ef4e72accd941bc3b1651785f1a6aaf0b022996e": [
+    [
+     4,
+     2,
+     false
+    ]
+   ],
+   "eb42fbe14ac1eda45caf6b965549603c061ca99d73d9c265f15c781b08f8ff85": [
+    [
+     6,
+     1,
+     false
+    ]
+   ]
+  },
+  "all": {
+   "fe907977622e99a9d8b1753e2a6eac2ca38dce445c63bad68acb1ad75d76d076": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "altercation": {
+   "097681e3b7b26f7049fe12f9179c3bb404bc5aab5fe2bd8c9b97abef3ad1d4a6": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "among": {
+   "41d189b126e0a4ecbc2d0e61007be94ac8ba27d4208f6a684f936526821e11c1": [
+    [
+     2,
+     5,
+     false
+    ]
+   ]
+  },
+  "ant": {
+   "7262a0e67f64fb10d0ac4c046ba3ef6067ecc877a31624a1ee454d062639d86e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "apple": {
+   "8aa6aa22f6c44e99a17e60e6c54420dc950e1cf78476e79a9b21536dcda57f2b": [
+    [
+     1,
+     5,
+     false
+    ],
+    [
+     7,
+     15,
+     false
+    ]
+   ]
+  },
+  "archipelago": {
+   "d586f3210db510afbf6202908b11c5cf9559db8334ee7b5401e9429273db7f0a": [
+    [
+     6,
+     1,
+     false
+    ]
+   ]
+  },
+  "arm": {
+   "22385cac13bab43b54567506a3c9e7e608a7ad648ee8fb740899b73ae8b40da5": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "9c407cbbdcf3fcbd9db90da3015ca2be57b7f07e372a878a04092b98ccd5b3d1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ash": {
+   "5d591a64f333962fcb7b76e1f4906e11bd4326d0314fe29985eb344165af876e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "dc5f4ef0d3a1ae6f2cdc5fa8694183875401cee7d69d3a1db47d3231302187c7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ass": {
+   "07386b810c31220689859ad4f9e0b6e52bd796ff45f117aedde79d904dcb65fb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "asunder": {
+   "5312e18445372ea9619e16f9981c8c2570b1a7d704c3b2384ed10ecf77c3b8f1": [
+    [
+     1,
+     8,
+     false
+    ]
+   ]
+  },
+  "athel": {
+   "ad334b0ac1f9bf5dff3bab3b1f08f0452f8dfdd613058c770287c19abee61035": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "athwart": {
+   "888e711e0619bd254d34912e167409a82e50ed23217f999e567dbd920612cd7a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "aunt": {
+   "ffba4d75b4757b51656a6d74237e1daf2f6e9e05c780a09fb994c7e9e247134e": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "baa": {
+   "d8fd7d2607a57acd6ee365b26c726151e98672a5191b5694077d8c1bebfef8b3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bababadalgharaghtakamminarronnkonnbronntonnerronntuonnthunntrovarrhounawnskawntoohoohoordenenthurnuk": {
+   "c4ac48f4962ad98456fd48c5bf5efb6744548968a5f05fefe7601f4ec8995aa5": [
+    [
+     1,
+     13,
+     false
+    ]
+   ]
+  },
+  "babe": {
+   "95afca16f566333d10378e134674df8c22857b6c238737ee6fb9b515bd5b3a7a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "baffle": {
+   "4443740ca4d94b4cd0a6dfdde2a1c61c21e5db7a2277fced8834b757c73d0c95": [
+    [
+     4,
+     4,
+     false
+    ]
+   ]
+  },
+  "bane": {
+   "7cdf6e428ed9092e189b02cb5e0bbd8cc71871e632b55e041abaf12da1f126e4": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "bang": {
+   "e4b67cf2bd43bdb449e498a4e1ce1ecd4fbaabc4708dd52538c0eff4a49d9eb8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "barrow": {
+   "088e6ad4a6ac76f75e8085b34081dc66b971122c7448f815b682a428b7c96fae": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bastille": {
+   "f577b35908ca5c6b942e5ae79cbecfc64de14868eb0183d1b659b0b00a1bbd44": [
+    [
+     5,
+     1,
+     true
+    ]
+   ]
+  },
+  "batten": {
+   "06745adfdd406d302905b74be6cd221bc3f5333685d6a5b166d0494e31b07477": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "be": {
+   "12afcff5a122263a6e2749ceca8097b1735cf380c739bf979842ddf84d1eeba2": [
+    [
+     1,
+     7,
+     false
+    ]
+   ]
+  },
+  "beach": {
+   "bbb667b7947881734268e05202f1a1c2f5923b7eaa26b6ed25d027388ad1b7b7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bear": {
+   "cc226cee184c7680efa320416a10b3db25246180e0997b8ee82ca76d1b7da543": [
+    [
+     1,
+     1,
+     false
+    ],
+    [
+     3,
+     3,
+     false
+    ]
+   ]
+  },
+  "beard": {
+   "9a4dd37927e1557dab7b70855fd37752e0d51181e91d29ae117e6096da435945": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "beat": {
+   "8f231b34b5ec0beee4c246546a3d9aae14a27db88578e784b2cf637b44e192b2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bed": {
+   "66a5c41c65afca57ce378ad7df1e875b36e94056143f7ec52967344640b94b58": [
+    [
+     1,
+     1,
+     false
+    ],
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "bee": {
+   "5855c9a566d123283099cb940734298f328f184b066c8b62a3b9bb6533ee5dde": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "befriend": {
+   "b720f2df8b24fef9583dccfbb959049ad75e74c60ab292dd37193812e96942e4": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "bergh": {
+   "e084f9aaca5eeb6a82af78b4c8a66216100e077814b403be4ce6648b7225320c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "berry": {
+   "acbb9c26b241e7e95abfd8becb530f72a49c625675321f04d1b0384cb9d4e7b8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "berserk": {
+   "c549e435f488305fcc1bf93fddc586c690d0a949fba947e2fcfd9b9262f7317b": [
+    [
+     3,
+     5,
+     false
+    ]
+   ]
+  },
+  "berserker": {
+   "92d7a01c9d05bd17bd79852e8c1ccf7ad4201a0fb113225b3774d2d4a6a0a659": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "beset": {
+   "c47f20092fd47740691bd0c47aacfe4e352acd5638c8c33711f755501d9cffa5": [
+    [
+     1,
+     7,
+     false
+    ]
+   ]
+  },
+  "best": {
+   "01dab8304f888b06ed3b00105017a923f37f9ce9fc8877992be57ab2b2257a20": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bide": {
+   "3253da63a60ba503ba258aadfa52e619028eda0f100ae5aa9766b22b887baf4a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bight": {
+   "2ea1017e0a588aacadc147d0a2ef25ff81edb27925759c616bd9d59b02a8fb2c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "birch": {
+   "ee90714f1866d8a558221c6e2925629b41d586982ce6c6ec50c7fc45d3ceb39b": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "bit": {
+   "324440b60532bbc219f3618b19f32ee0aff5e653896101014a277b91fd73acb5": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "blanch": {
+   "311937a2035396a4a959d079bfa695373534f7ea007f8fac1595f8cb8e13e8ed": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "blare": {
+   "bc5dd6d53959e6d2f3b50d4495447259d3d10168633bff0008100ec02a2995f8": [
+    [
+     2,
+     4,
+     true
+    ]
+   ]
+  },
+  "bleed": {
+   "1abda97cea7ed781966a6d3dcd03a89659cafe082e9152298fbb79f126eb8cd1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "blizzard": {
+   "80e7531821c67f373158282e3ed2b24fea9e6d3feaa29defe7955416d81e4749": [
+    [
+     1,
+     25,
+     false
+    ]
+   ]
+  },
+  "blood, sweat and tears": {
+   "5671240860a01f4f98321183f18b7fe9f5907092c682c69acf457f9c9d288cec": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bloom": {
+   "c4c952088cd4348b4e2e5b4fb59c160c31602c038a90b5923d5397009623cdad": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "board": {
+   "3566577777c2b0dfbef07717e5d773e3c8986597f3c620631718e271bf677984": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "bode": {
+   "645f7f7372f96eacc6b9b6b706648b08d493cb752575fcee86a2fd8669948373": [
+    [
+     1,
+     2,
+     false
+    ]
+   ],
+   "a9f9a647991246f836e6046429a0000cca24175ebe1cd3acefff14726574385f": [
+    [
+     2,
+     7,
+     false
+    ]
+   ]
+  },
+  "book": {
+   "4f4b08ecc25154840e51de8bb4acb876ced5350604fa654d088c2eb8b7bedbf6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bottom": {
+   "25b556e79679de1ea4406c125e50e90d2874a9cff717192e3d66531a3a00f3d7": [
+    [
+     12,
+     1,
+     false
+    ]
+   ]
+  },
+  "bow": {
+   "08738c621fa9f1ff70f12ae3821222a53d8ba302cacd3c09e8fcdb1077fdb679": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "1ef78f4cb4baf4e975b1d242761ce20b8b464366cf6c5b79936e122603823cb2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "cdb793857aa487429ccc931985d8f9f1f5db9ade22e09056264266fd2a9f3cc4": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "bower": {
+   "344ce4f3328dfe2dfc25842ac2dad36fb6ef8538ff203f2bc8d85d5abb0b3066": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "brach": {
+   "4c8082fc28e69d63920cbc8b1bbf0c0575ef1a62c410cecf4fb9b64575c05720": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "bread": {
+   "3073952fe6287fefd05ae679f0c9b3a3114aa4626970dcc42cc591f8a3707ff4": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "break": {
+   "b0cd5c4a97a2b9fdb865f5e5a2f5592ad2cb094b65bb595169cf4d8f5785589d": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "bride": {
+   "348ec1e710eb1ab16b02c2341b917b86cd828d5e55288603b615435c905774cd": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "bridge": {
+   "1d56a096f946f019b67a097f2535f0434a4cdb25d82590e87d5d45f3e8cdf6cf": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "bright": {
+   "61594dca470a6a52501576c373a13f24bef9ec49577ee636e27f900f27ea1c7c": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "brim": {
+   "c5af3266007574f02571bb60830049e9cb917e6b8e97d399b3a2e3e2e1566fb0": [
+    [
+     2,
+     5,
+     false
+    ]
+   ]
+  },
+  "broad": {
+   "6ee75204838739ab97aca627e9d547aa7c6a16383e323b035aae14448281539f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "broker": {
+   "ec9645267160054b4c48776cc369741b9265efa55ba047d2d9a5b087c6bae344": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "brother": {
+   "93749240ae53fd142b31f806059a3d3f26b614d108f5c99dbca66cc84cf4a158": [
+    [
+     10,
+     1,
+     false
+    ]
+   ]
+  },
+  "brown": {
+   "b79c3f200c3a9dc876461d1b4c268b6e544df15fc383281e25d8b6cfe2b7a286": [
+    [
+     1,
+     8,
+     false
+    ]
+   ]
+  },
+  "bub": {
+   "69eee9d7e476a3a3291f6b94c5a056fa9ebdc041d4178007cad6e549a116892b": [
+    [
+     1,
+     1,
+     true
+    ]
+   ]
+  },
+  "buckaroo": {
+   "056aa8c7a0b5b15c797b71119f17a417057199120a67b00a2c0dd8ccaabb5017": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "bungle": {
+   "7840d7733ab87348d00d5c5310b5ac499b1a6d5ede7610ee4f70ce4f519a4123": [
+    [
+     4,
+     2,
+     false
+    ]
+   ]
+  },
+  "burn": {
+   "75476d3c5820eced355e28a95d1d6448cf8acee57be1b114d286d39fe906a7dc": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "bush": {
+   "e7e9ec6c016c3dd146667d12bd07f459288797ce995478f13bdf171989da30e8": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "calf": {
+   "99faef831ddb648778d3ab9083c0cfed3de9fbd3db6b94b20243d6227107b55e": [
+    [
+     1,
+     21,
+     false
+    ]
+   ]
+  },
+  "call": {
+   "d01d27a8f9e844c08956194e7bfd16bed34156a2566c447e7e6c2bee9f25c1d7": [
+    [
+     1,
+     13,
+     false
+    ]
+   ]
+  },
+  "callow": {
+   "efbef410f000da4556b25d94bb2a5d0d6b706dc1a534741bc9649e33f710ef84": [
+    [
+     4,
+     6,
+     false
+    ]
+   ]
+  },
+  "canard": {
+   "c020abca6beddc7523b9b2e122747ba1ad5c769b6f9daba43e453f6ff83553eb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "cappuccino": {
+   "8b77b121597cdc042f5dd37c1fde94a43ab85e2b3380a81600e18c5c88604199": [
+    [
+     4,
+     2,
+     false
+    ]
+   ]
+  },
+  "caravansary": {
+   "b310ab995ad921a59dcab764c9de2649855b32e8b283e56768c2db081bbcd997": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "caravanserai": {
+   "0753da52d3664a4a653cd0738bfaab811c9d845b7c18c52dcf92f8838c9418f1": [
+    [
+     4,
+     5,
+     false
+    ]
+   ]
+  },
+  "cat": {
+   "3b31367556b7622f245b31f389e5d68abba3331662d7cca7a6d97aeb73f53dde": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "chawdron": {
+   "be8d1fa526136177ce559779124166b647fba877fa8740a2134600dec93bf69e": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "cheap": {
+   "ac93dd61cfb29ab452710e638542f4dc0ceca2e4d53981dce10dc2d98279013d": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "chondriokinesis": {
+   "b1f48067e4f6261eb6d163cfe15d7be07a019be5f00ead15ea17b3f17177101b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "choose": {
+   "5ba2ca9d8a56b6965b3747a9ed01f3702fc66008d79a2b021296b03ee8ba2879": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "church": {
+   "8e96d3ace0bd60d4c4fd2dbe11bd073cd374001822e410fe67416d76649d4447": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "churl": {
+   "fe4ec9b9bbfbb3053201d21be2c80f5b1a5451143c91b35ca421edc76086f365": [
+    [
+     2,
+     10,
+     false
+    ]
+   ]
+  },
+  "clean": {
+   "6ad9d7b06fe102b468110c893d581fb8f22556ce563fb909670059c14f775212": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "clew": {
+   "71dfa65ceae5e9b9639fbce414673508690628623a88186890b4528e70975a5f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "clue": {
+   "d2a32d76538537f1a19e54db1ee3479a3a47286950da86eb73344ed99460bd6f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "cluster": {
+   "479e61068dff006786ff175bdc20d46891ffe1dcfac260768d3696ad68e9d045": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "coal": {
+   "d430bb15a5ce1c7db06183188bac5da73872aa3b8a001a450ee27ff014fea02f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "cock-and-bull story": {
+   "b1c975b84ba54affa417ab0ba0eee0dbbbcf5d732d8c73614671817003d8a7de": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "cold": {
+   "49c24e2a2a328acd12e1892b2caa023e0fa3bb39174d0ca0671eb1c70db35fcc": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "d710e97b78862acec1d83240b83999d8207cae73d2ca789342f70152ea9b52b5": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "comb": {
+   "8446d57fd6dc338dc3bcf1da56bac0b2724e3cb63691a7fd973e7ba9f854967e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "come": {
+   "e027409ae4137d48aac6a545215580e7492f1508bf6c6fd3c7da3a1ab2ebd244": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "comedo": {
+   "533b009d3cd5ed0f0658e3e39bfa86359bc179a985982bbe95b7fa9676b017cc": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "comely": {
+   "d40acbc6032cf1dc39d4db73ce1df9bf14039443420d2b5a4f73c0dc9a6d2225": [
+    [
+     1,
+     2,
+     true
+    ]
+   ]
+  },
+  "cook": {
+   "d8b94adcb99fe00f04975171dfe9870f9d527ddf064f20cb048fedd5319c10be": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "cool": {
+   "6bc72cbd2c46ad4ea7ca36bfba1d41a990bb2eeaabe801a06fc7dbad7df1a02a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "copacetic": {
+   "02878814edfb2b9fe79248f01d7f69a272c5b976de5d81b5b9c4a58606ba1f4e": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "copper": {
+   "647fd04f0b3bc3787ab6d106b30632420145f9943a31a1436b6b47aca466ef02": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "coriander": {
+   "2fa131a0df399dcb7815f2e399a4f1d7b6d79b9333588674366bfe51a2e85f3e": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "cormorant": {
+   "4dfb0ff0c78cac0bebb018810de0067132fd1803bb3fe5a41f40605756e2490d": [
+    [
+     3,
+     3,
+     false
+    ]
+   ]
+  },
+  "cottage": {
+   "d1b1a5344900e1e81da3698f98775a595e4b955ef827a5582dfb0f2f50061b2b": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "cough": {
+   "35e69c8460c43ddedca163434c4e186521d7064a3cf594d79e0a59b6311a1d5d": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "cove": {
+   "65dec369dd012394fcf11ea6dacaa0eacae47f2a04dea9c382b83dd54e1be17e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "covey": {
+   "4f01c28ae738f39ce0ef98006f2e9185663a2da30e1acda25cd7412328d4ce78": [
+    [
+     2,
+     2,
+     true
+    ]
+   ]
+  },
+  "crab": {
+   "b7bceb8d537a5191ecee52ad2a5f968458d800a506daca09962339c40106a736": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "crappo": {
+   "afdb8c6831bbb46c03fbc326f49b9597bb36c694e211fd5ee35cd21dddfee6cb": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "creep": {
+   "028556907dc39a6a42244d3d0c21f508ca03c554cc3f06f3a1167c0e622d95cb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "criss-cross applesauce": {
+   "7b444559166b8112d2155ac8394796c499673458a5f1609992e41324b1938fab": [
+    [
+     0,
+     11,
+     false
+    ]
+   ]
+  },
+  "croon": {
+   "8423f4ff0782381ad520f5ae207629a7730654be5f61486fd9aa0f078198beba": [
+    [
+     4,
+     4,
+     false
+    ]
+   ]
+  },
+  "crop": {
+   "64b2028d2a075c87367a643e452e0fe7e5aec95e3d5c12e9080913dcc90e67e5": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "cross": {
+   "4f3beeaeedc1ebdc6e3926e97862d812bccde24e7cad5ea12d76b95e3588d63d": [
+    [
+     2,
+     11,
+     false
+    ]
+   ]
+  },
+  "cry": {
+   "79c33715f0554aace37f424387e5f33e6d5062962daf43cb7a06df8c816c9d3a": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "cyma": {
+   "87971c6ce604d568e13f9e567fcfd004b58eb352b9022feaf18fb940d3b5a16a": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "dare": {
+   "cd05e1224130cc5f7df1e893797959f11c22b79b0d1bbbc9b71654e2375a7ffc": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "day": {
+   "0c29e71cc2ef3a6d2b72ffdaff76d90cba722a27e7efb978e3b4e79dd677976b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "deal": {
+   "2e417802fdace03974e988e3ca277a10b6c1a1a22f03a11504f74865538b3ece": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "dear": {
+   "2ad34de1e2af465724c76249f68c744912d2979bf46393536a31add32c6c551b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "death": {
+   "8044267bf0a8ffce151b53d70bb2b95736bb62626ec952506d9f7ff63c905cd8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "deed": {
+   "ba4d0f8e27d2e587c34d9698c103f57da2dac1cf4f70a01af0a002996c6253bf": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "deep": {
+   "4712701585822d0826986a0d525996b907edb6a7e91bc91509ebed37327a3ef0": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "defile": {
+   "7c6c543ef2bcc4c0098fd600145c759f6ad9d07cdba850ae07c4f6b84f7ec6bf": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "deform": {
+   "858229b3b66d973672f9cc4ec27f130e5a2063d4f454aabdd4ea9659cc24e390": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "deign": {
+   "8319d8fe2275d8ef38974d07f7b411bae1e52af6c8a085c0c80b72b0b41773e4": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "depth": {
+   "c2c725ea5200b0b373e9e4508b0db489d5ce067929e6e992016364b0f671ec45": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "deride": {
+   "9c023a2e1c11fc1b4a7d3d1f96595e522885e173c76d4a6531d7a45845ddcb97": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "dish": {
+   "5a3b2c6745780bb058a44ea23605372d2b4bafaca0805f79c0b26aba505a772b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "distance": {
+   "52865c94189a82ed4797922b7495ce214d28f15e4aa171853530173c0adc6786": [
+    [
+     2,
+     5,
+     false
+    ]
+   ]
+  },
+  "distil": {
+   "75e424f2f8ff80f8d6222be5e7413954e8f8733f550f7cb22206c073a014facb": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "dominical": {
+   "58e55edadc16de5025f2068eb6efdbaa7700405aa51648270878c19c22c4b7a7": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "doom": {
+   "414836d453ea2f6ead760c3367b92bc0d0e20abe296b9c9c842e4a5837a5684c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "door": {
+   "7cff27a9b376a17bd3875b0afdcc1a20b9daa670f0a898a5c0c877b134bc83c5": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "down the banks": {
+   "33460210cdf387699c46f69a07a894cc362df5afa0683acea448355797fef4a0": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "draw": {
+   "c4563023ff79b1b480cd977b3763903a9e2d0834e0fe6651ae0650dc73bfa90e": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "dream": {
+   "0276a049cdfcd2f5bbafacd722273ab0ee8832714db8bb8f425806859872157d": [
+    [
+     7,
+     2,
+     false
+    ]
+   ]
+  },
+  "dree": {
+   "e4fa2e08ee42be8772b66fe9fee3c91352d81128faa1529fb8bffb7de46b9e79": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "dreich": {
+   "3ccc004c6d0f25ed68dcc3b5255b19c94cd93da5601dd1e66459da190b4d6b8b": [
+    [
+     7,
+     8,
+     false
+    ]
+   ]
+  },
+  "drench": {
+   "b9ebacb6a3a521400651ae6c53091ae2ac409ac68207b988c87510f07332db96": [
+    [
+     1,
+     4,
+     false
+    ]
+   ],
+   "f7892d36743fff60a6f3235e0b3afed3c1eeb649ef3ad8a0c6732163010b067e": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "drink": {
+   "2fadd6d72b290b2b4d24ae277df62ceccfe665f44e5f0ad766855396840a7f27": [
+    [
+     2,
+     1,
+     false
+    ]
+   ],
+   "ca32da6a60945064a6179f87e0f264f2b73d212ab44ea11f64bc1491f662e33b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "drive": {
+   "2b541b324fdca138ce1e709a69f662296224b63a40cf6f98230817781962559c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "drone": {
+   "487bc21bb4b538efac36e6bda9aadc5d958c54b1d31538e923bcc73f2526ac51": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "drop": {
+   "59e1d3c9c5038e9d450c40dc4473d0122d82757bc3390f1a1afba151d99bec91": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "d10d4260854c5f7195b7b4d0ab25d68f8d88b56b4088838fb0c5093ea40a0e58": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "drowse": {
+   "8b728b508cfc22e2a99c5fedd72218d2f0ccba31651f32063e10964b64291b76": [
+    [
+     4,
+     7,
+     false
+    ]
+   ]
+  },
+  "dry": {
+   "0d94c7ccab591260e6e50ada3ef61c9931881610fc1356293ff9eae194a7d8d5": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "duck": {
+   "03276c693e35053700a933d05cd077252fc1799e9f1f0e2786df58c8ed38b60c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "2c2fe0fbc13e89123d80c7b950c5891f59e668f95e56b18834185dadd938c411": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "dumb": {
+   "3a6631c59da565f9f9f39314d6f4b6781778d510606c08c1e12ea34ed7bf2dd2": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "dye": {
+   "1375ebeb9093013037b11f1b3d95d6633d1fc673bf973226d5020cf706c8331f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ea": {
+   "fda0dcd7ac298801984dd57683c8f97987161b92335efe8b465288037f645198": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ear": {
+   "e991a0c7e1ab81c54f677fe322cf396b0b0c141f56237a71c982b2efb519011d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "earth": {
+   "1496bad29ad3180c4f9eccdcec2a3f022fa2d14a89df96b06a5e59b272c59c37": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "east": {
+   "302e0e436466fc930414e115c50664a446576b627d89ce4790629042e1ac81ef": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "eat": {
+   "b293caeeb2da8ce49ac75a7a492b1e585b9c478aa1827e3f80a85c5a1a39def6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "eel": {
+   "b8058c71673205a3cc2298e6af56cf425f1f5748a13e14a835b5b283f7b40cd3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "egg": {
+   "cd45bd98d9fc0b9f6108893fb22e36412fd4f5c769700612a6f7f133cebc1d05": [
+    [
+     1,
+     8,
+     false
+    ]
+   ],
+   "d0c3895463937300227409f1dbe018b2552013b5b2b1ed82eeefddf6dbe94f6a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "elongate": {
+   "7645341ee7fc96553db7571bf360208b708e885347b267232451189c661349c3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "embroil": {
+   "2f2c46cb6c2dfbdfed4236832f4dba5b0c3e7535731e4e0e70dee11598e02845": [
+    [
+     4,
+     2,
+     false
+    ]
+   ]
+  },
+  "embrown": {
+   "33f75d0364ba9c7f290bd23172ce140f9e55a6ffc1e52e22b3e9345ba9fabdf5": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "emmet": {
+   "8931af696fa3cd8012a0cf8deb33375560e31b1861b2f776a20ee24f7039a036": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "end": {
+   "c1df9a57e2770ba0e4a04dfcfd187ed31fdc0bc856d9d216d033df4c21dd196d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "engineer": {
+   "a72e33533f6eef37481da2950152e38ffd4ce381432b320d159662e0a29bdd60": [
+    [
+     5,
+     5,
+     false
+    ]
+   ]
+  },
+  "environ": {
+   "074fcd6aa4242b4543be54becca67439a5ba4665e2e84b12cef9d3c1f3fc282e": [
+    [
+     1,
+     3,
+     false
+    ]
+   ],
+   "8ed8253627c87b24c34ab450a7c693a9ec654f3436e679328aaeac954d991316": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "espy": {
+   "996b4c867ba8e323ea2ac31efef1c5b949d18d5292b0201d5e3f4c9c2bcb726b": [
+    [
+     1,
+     6,
+     false
+    ]
+   ],
+   "ef15a2d10aedec4c0346d325fda9c138fd73a5ec9ee0367cf6e605b834cc7e2f": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "evil": {
+   "7ccbb13129ea822e042c5c09cfe5f69e779df71f5963f0114878eb5736092763": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "ewe": {
+   "3b52709e3d816af2bf12cc0abfaef6a1f134c454b10aad4f3d10917eba545485": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ey": {
+   "3d6b338f8547b0d99852f9b99bbc7d1e12b550bf71c569b5b9492ca554e08041": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "eye": {
+   "cdc4282055ce432b875a76581a17daeaf60722fe0225d65784a807a511aef309": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "fain": {
+   "6796ca978c9ddf388209f3177842f1cbebac8b0b234d1a11605bea891dea7fd0": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "fair": {
+   "59c3a59475be07517561fde7b30cc853b864215e7715e5f4c5c41a44e85ee13e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "falcon": {
+   "1fce51f2d1c6047f8a67e68c8704d315a4e76ef18edabddcd83f6e8abc3f0dba": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fall": {
+   "1647b86d0552fdec4bb13a792ced3d0e180ff3bc3d75fe749281aad2f7935cd6": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "fan": {
+   "cd1469e827327c345b4ec710d730e9e1a6dc0389dfb175bfa2e34aacf61244ed": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "fathom": {
+   "3576c15315231016c58688d7f37e19d41469701cf4bfa26ea24f1abc76268a3f": [
+    [
+     1,
+     10,
+     false
+    ]
+   ]
+  },
+  "fee": {
+   "14e99bc78c30ae4ac6697471210fec47cba7f91a1cd563c3f322aefb29a1485f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "feint": {
+   "959e59a81864aa0e2d0b33e744d2db9bbb872a0b76c7d4570f509934091e51dc": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "fellow": {
+   "5c9c90ee8b868f78abd74347bd822b80014c5016bc85b3df5fec4b7de519e88d": [
+    [
+     1,
+     7,
+     false
+    ]
+   ]
+  },
+  "felon": {
+   "e7a5eab3e94a7c76db6025aee3419576f53f1116aa921392a7a821ec25928653": [
+    [
+     4,
+     5,
+     false
+    ]
+   ]
+  },
+  "fern": {
+   "6072f92315b063b6b016b041d8246b6a2527cfd788afebd41b362d968a3b1c34": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fetter": {
+   "1485c6048b4739190d4ef3a073092052705a0b8d07f915bea29e1f39d2a6bb6d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "field": {
+   "3e95f1c20c909689895d2f2e07c46b1e508fa979ed3e852e69f7b44e58873a7f": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "fiend": {
+   "7f4c0ed2d5c2e8845d16c2340361a34dfae05649dcddf2dd6b7cf6a1aa814ff1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fire": {
+   "9161979146e97211db2bb45ef12200a8f1ff4fe8a01fbdd6710e193ac836550d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "first": {
+   "4494792734479c3238580cd1f61e6ad6251ce59147bdf06f374801df7ee71528": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fish": {
+   "23a45e2adb81176c1d56a2dc5e1f3947e785a73a94af7910b53071cef6c52b4a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "5b237e45ba0af749f172d244a34e78e6a3cce8ac28f68e53898b5b4afdfe6cba": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fist": {
+   "449bb5496cfed8a6ef21763d91fe12352fefac7561290e402e9a1833774f3716": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "flagon": {
+   "81e593f2ffaf3524036999e169cc8dc240e1f96335d2ef3fc2ba5829578358ac": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "flapper": {
+   "3d919781ee09d2357e8f020876c85aab616703a07418b088740af2b6ee644c02": [
+    [
+     0,
+     4,
+     false
+    ]
+   ]
+  },
+  "fledge": {
+   "95602f3f1a2a40930978f186b31a9f61abf4f3b8327c99027b1b761bd8d6717a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "flesh": {
+   "d7d756768b962f9d31a26d9cbaada3d30e0d57cac0bad1fda9ae30db5e05ea4d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "floor": {
+   "b8a42b0ee108bdd2d28ff7952b295b2fe089a2735d0545c108a6d3642540a47c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fly": {
+   "127c9e8bb7472fe6ed4a75c95f5212107203bb55998a0eabd2dc20e746984985": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "1451c58db56573ab371bd2b644b5c829e4ad1a9537bba5695d7e38b569cbf5f6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "foal": {
+   "c94a00b4fbcde4cca95cf85c027fd5af3da8fa4ff2f55bd36b4693129c4e9f69": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "foot": {
+   "e5927445fe9f3c22c9244753d2bd5cbf7b1de0c93913394847e7e269b0ca973a": [
+    [
+     1,
+     21,
+     false
+    ]
+   ]
+  },
+  "foul": {
+   "b1d46bbc34d7fa2a1f00ace3289d1ae3acc92912bc02493fba053c9a87660481": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "fourth": {
+   "1141bc92525ed04f2792724f2b1fe0002b83b855b7d381cfa40c048a6175db62": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fox": {
+   "b487a2bd8bdc823e93add2cd8c7d1ff0e69dbc60c0f7724a39c0fdfe70e20125": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "frain": {
+   "c460ff2aa9118efd2f3c7789c37dd29b053c18200752fdcb6f844a46dc9fea49": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fraught": {
+   "30d5fece99be10e54a21ada624c30b768f7c3436a517712858c9e63e93ca1903": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "freckle": {
+   "cfca0506fa91c2b10b8f863b3fc1eb0452d75798d5f4cb83ba7c63e92f923a27": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "free": {
+   "4f58cd971e6b6992bf8480000ad91d3af73bf89f82233a20d30056286912ba83": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "freeze": {
+   "8a7ed4fe622bccf0e75bbb17985bd54b8601e08d8899c588648599ede20073c3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "freight": {
+   "f797e7ee8d4d924a6871b4678e2f34cc9e96d904b96f8013bab3ba5836b84507": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "fret": {
+   "e45d9e48cd1426fed874439cdaa4dedc2d29b772cdce3cb67b310483ac43362d": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "friend": {
+   "6031ffc873ebbc9b1422b62b86ae2098f803f776c11ea4b22add2229b3d9ea98": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "frosty": {
+   "7a533c3db89c415d9ab094577def62e9b3ad4f57992ba11658f3fc27340cb4aa": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "fustian": {
+   "78cd58a6dd06cb5f76d248e9c5605e65e1b4b4eff62fcaa38ec3b8991ce66611": [
+    [
+     3,
+     4,
+     false
+    ]
+   ]
+  },
+  "gack": {
+   "c15969a657ae0c113f5b54c7395c1677adce8287fc652cfc3138af68e0283c23": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "galosh": {
+   "fc888ba1dade3331069a8273ef3ca845d6d66685dcd5bb054d59a6c3da299128": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "gander": {
+   "87266ec1d5abba4be78aa030328f4cb31c97fbf1a93d76ad72f759b659742793": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "gannet": {
+   "8d1382b80b9057c9e4b4bf6558cc6acf8730d6c4bddf02df7c39c5b7186e8dbb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "garden": {
+   "8aa09fad1ae6ab44e8a3cce3c5d8050012c5ec601dff629ac7fc5d73592be28a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "gay": {
+   "e3a65ff7ac8dc86259f3c249b822d81e2840a5bd37785658b3e526490acbca43": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "geld": {
+   "661c1b33657907fea0abc397b1c7ee1559acca6e250db5c229150d82955eca4e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "get": {
+   "c1e0bb6466eac8a2fd52cd3d1dd45a5a92ca7f1c5aa2213d98f46b0d2df111b0": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ghost": {
+   "a4d96d6e877660b0ee7eef1231686a32fce07dfbd4aea15058337e91811f47bc": [
+    [
+     3,
+     11,
+     false
+    ]
+   ]
+  },
+  "gift": {
+   "bdb8d1464706a211bf3c4510098f150f8b4fe6f5a7b122967894ca40e0aa946e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "girdle": {
+   "238a2340ec186123c3a1e0b720b0953186318cb7badac9c8764c0ce5f9598aa3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "girl": {
+   "09024c7b21ed652e83e3ed011606eef1d61f6d2674fb9ec05619a1c77966709d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "give": {
+   "55c67323b645687b2a2a7590507f7a561556930a950ba759b067ab2d2f0dc13b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "glacis": {
+   "9ba38240d87fbec399952a6824742a4590de94bd3cd2607b6c1dc5c850e1bf16": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "gleam": {
+   "e342014f4a3c55365d48279618243cf100a2d9d856f5af029f6688a73cff5770": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "glimpse": {
+   "ac61ec1b18083ed955375280203fbc799ee78f78a4a8f5ca3684a7948e3626c2": [
+    [
+     2,
+     4,
+     true
+    ]
+   ]
+  },
+  "glow": {
+   "51af7bd613ec392a57b41f6a090cde55a89f070cbf561b625032763ba4c7dabf": [
+    [
+     5,
+     7,
+     false
+    ]
+   ]
+  },
+  "go": {
+   "8528487b4f853e6c068167951a9c3bf04fd6a5ca565e02c97e013f5c73e9349f": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "god": {
+   "b37575608f9b640e278378f4f78e45ac07a463dc02af8c1a47876bdf496af4e7": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "good": {
+   "e8a7d7c8aa282156ce6978ed7af57448f33103af68285b56c6b53d5a72f16299": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "goose": {
+   "6690de312ae780dfe0bd6d55563bcd196d4e559f806c1e2d0f729550d34ee7b1": [
+    [
+     9,
+     1,
+     false
+    ]
+   ]
+  },
+  "grass": {
+   "e8f3bbf1e244fd8524fb69090773bd6cdac1aecc4ccb3754cc1fbf65257233b0": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "great": {
+   "2d029ca5f8aa93c625c2852d85543f74648749abb472bb03abd0a476a3099602": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "greengage": {
+   "ac64b8414a546d6f73f187e9ee9cbfd408fbd7c9a8852c6ff396064d4648d67e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "grow": {
+   "99a0e8435d7d3b14028af7d0f11b2904e3dc86434bf74f1da20550416fcaf7d7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "gruesome": {
+   "3ddc29020b0316aefba237bdd7f1279058e3c9f4d847818fea4deed727b8b265": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "guest": {
+   "a938e6188fa20ea0e5d9856b2b3abbe01b7e8249e77f2ebcb9e272fac84bf4ba": [
+    [
+     1,
+     14,
+     false
+    ]
+   ]
+  },
+  "gum": {
+   "98a60c4b50416cdcbd424c8b1377ab890a54b70b7a7c73779f707203ed2e7226": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hake": {
+   "2de0632e8c9f08b55028fc32f9df0a7237e57e07ea68b80872a57ca522cf913f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "half": {
+   "692959157b80a6ec82205742be084cc4e9607d0eb455fde2425d10da1bd87619": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hard": {
+   "23972ec5728b7bf00852c5c58f0af5d6cff6b1f144c61c578763e49910c96bdb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "ae7f3c07b0c6b7619d0b606c63afb4d6853bbec324a797f10b8abb7b7133b447": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hare": {
+   "6f0aa44fbd06b2bec01d68ff9f2285faf01c93e520f1bb459ff5ebc271520eca": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "harry": {
+   "05d9a86c9305bcd9a90ac0098cdbf86930ad3e18b711b555da44fedc2b3dcd85": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hart": {
+   "b04e1a01097e5784746f2bdce5f78e45c9cfe02e68a8ef5f6651034de5754c2f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "harvest": {
+   "d5cd4cf9a1d33543f4f7f42f8d734bee82ef33a3a64f827350ff49fe92de404c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "haul": {
+   "ace801168c0e57c8829effadd0fc68cbc7f824d7285cc89a4fba5436b3bd1fab": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "have": {
+   "c047e0a5040a78bbfb7d835b8f8b1fdec74fd46c073363b03f623431f5d3d8b4": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "hazel": {
+   "57cd426143a647ede7c9879e035c8ee8de07c1dcc3840c5e59fa9a0348c18cbd": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "head": {
+   "e245fc65066b05cdd270807b77cf76acf458f0ba53a7bba7b29c2a82f0d863c0": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "heal": {
+   "d51b983ab7d1068e0055eec677be189ca45239523eda6cfe40725788397c6453": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hear": {
+   "28116a28cc65cd33b30819d68fe9ab6909f97030849494cc1fed60d40dbbc9f4": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "heart": {
+   "1762904f0bd3bbd886c9c565d6e0b8154b3141000dddf639a5b2da2fbf7d6c41": [
+    [
+     11,
+     1,
+     false
+    ],
+    [
+     14,
+     1,
+     false
+    ]
+   ]
+  },
+  "heave": {
+   "6d57e0f86475893601fb588f5b3af25e2e2300f0d5414c11935e14261d3e133b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "height": {
+   "8681151417b9ddc14129a0857eb05a78e7a58e7892a245aac624a6e195785d8c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hell": {
+   "d46ba4c137fcf34ab7dfd935a5628f43aa1ade035a825bcb86bc5da8f2c78404": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "helm": {
+   "41bb2bc7f9a3d2dc27771ac5b674a04cab94c31f92304c367ef5d65ad74def1e": [
+    [
+     2,
+     2,
+     false
+    ]
+   ],
+   "894eb111737b9cb5b17851d55a8de9d66ca0d542940b8ad95ab6c8c9c0a52ce8": [
+    [
+     4,
+     2,
+     true
+    ]
+   ],
+   "ec82f240e5f920dc69ece32ff6421956a872d78cc42a683071689c8e46a08822": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "hemlock": {
+   "5cca05ac8c772ae38f064ee9b8b71c27b7ac693e523b38bd6cb98973542e90c8": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "here": {
+   "ccb34a5d878ac8fa1e73795d8e0c45a95370d7712549aee84621b8b74055f417": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hide": {
+   "4778d2ee23b670aa818a151c5ba3d2db32fac5f73b78645112202ee8782692c4": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "f7b432bcb5df6bf5f3e6804c0b26f0ade5157d2e270039a9d7e073dde74fb7c2": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "high": {
+   "8964767207e0e4fc2aaf9a8935ef7494e64b44fc1c48a0fbdbfa005c8d695979": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hit": {
+   "ca3c43323186b0a13759981a4835db69706e3b656bb92757b718f579d1e7b60b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hod": {
+   "a265b47da58edfd484af186d0928770e782b81338e57f2f84da5ab73ba56ca13": [
+    [
+     2,
+     5,
+     false
+    ]
+   ],
+   "d9104324b0a59776ec20538fd714f7b32b8bac65ae5924300b778be2563bfa0b": [
+    [
+     1,
+     2,
+     true
+    ]
+   ]
+  },
+  "hold": {
+   "1bcf77c9d594d84aa66620059e0299a51fee633291638d681f61d78d465618fb": [
+    [
+     1,
+     7,
+     false
+    ]
+   ]
+  },
+  "holly": {
+   "6addf106e7af56196ba7aaf8474785513c1eb77bf0fb93b2a7ad0bcbbc331d95": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "holy": {
+   "d329a22d44e87dddb4f4494c7ad26be79bcab0092a0f6190f6c83f0a4eae202e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "home": {
+   "6227fa882a391fae3785575920a3866ec2a956ce26543da999a2a6de4110d562": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hook": {
+   "90032476066c0196afa23c325658d4a6d4219ac2d209d14e15a9adbbe5c76c21": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hope": {
+   "4d0b5260de28a924db6b43cfb7af2572f12d019761a68cd3709e36e37b4dea03": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "horse": {
+   "8b7de598c90a7339d05b42077353b2ab81315093224e76d8bb4d31afa71bc57a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "hot": {
+   "17de2263255288ae788eb1b91dd904b577bc6bd58b94baf30d68ab8606cf7e8e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "house": {
+   "39001a643b5cd4bb01064a38aefbb3000e455d91dd782c998c20f1d52b367e33": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "ice": {
+   "3983768f0a80e0a2f2a94cf1424cdc958092fd9c3cba3460adce421233b4e90a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "if the mountain won't come to Muhammad": {
+   "80aa629a22aecd5a8ba1e60be51ba9115dd80dda16e94da2dcaa9683cdf23640": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "ill": {
+   "bd91877b0ebf34cc20556aec46ad8b881c1d728e5baa3cc197abd4c5c4922d17": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "immaculate": {
+   "e9102459040885420abefcd01c7dbd8a5220851b50fa06647c244ab0609baaa9": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "iron": {
+   "67363c4908a5bbea1291a2d6ac3ee08f39949bee87c137cfa3401862a6b27d46": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "it": {
+   "71410375af422166e4e91dc01dc5489afd2be0b63235086daa02655debcf9ad2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "jump": {
+   "ad1ee2640f86c4c26e5d21ccff84be0f2959c2a57921854887473530b991b851": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "kallana": {
+   "8c49825469b0a29690aaff187dc3d16ae7a6046cfddd7f3681b80f5540e38eab": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "kampung": {
+   "f3cfc171377dc9056cd0c1746ca64cea90ed09f6bd27e541878bbec369c05b80": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "kibe": {
+   "d8fd06fd072c49596f9450554aecc4828f7913f638202757f439957c4ced10c3": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "kinesthesia": {
+   "e5d2aa92c4489eb153774cbaa499f5b22a3bc782bc7ab5107242eaf1d0d854c7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "king": {
+   "d949cf6d3d60d5210def994ac31fab07867b205eca32acc98033e9b57075c319": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "knep": {
+   "c1564162f10d2bc742f4547e54fdd5c8a203b64dd1054d7baedb7f440307e119": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "knife": {
+   "ecf3ec448f7b85c1b14c43df1de8fa3b34124e5cdbcf2e42c8ccbba1b5db06b1": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "knotty": {
+   "40de2a94bee06ae7bb31534168902f1e44a153f575886d6604acaca8692840fc": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "know": {
+   "60c7d5f627727cd1bc8b215d3a3b97e2b398f37fa0e56378d9af5fc96d1f92f3": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "land": {
+   "1d26a0b700e8ba6884f4368c1437549c1c571705db83b095bae8ba6938d1483b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "languid": {
+   "6fbb3566f49eaed6168b8ce7b2780fa82030401a6d33f0063a528c02aafa68ab": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "lass": {
+   "d1d915bfc77732645053464da6ea11aeba0d4daf19ad2e95b5df35784912f463": [
+    [
+     1,
+     1,
+     true
+    ]
+   ]
+  },
+  "last": {
+   "17a92f2fa2252ea8530027a0384124e838011e29a2c4e03563ca76ad8099568c": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "late": {
+   "87e35c46c88a4f4d33ca79bf89c0f6832bde3300df5f23b06c06e358cc2836a4": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "laugh": {
+   "6535902a0c3ce2bfa9b1ca6cd7d7dad374087608a0b49a8ac380e3d2c82731bb": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "lave": {
+   "a0307cebcca7643985d8afabf1140c9e46575b17214777cb95a2de781c8ef4c3": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "leaf": {
+   "2e3266387a9aea19a869025a798e9ff690916039bb8b64ab1d38391ef4275c92": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "leap year": {
+   "3d7b682dbb38cd51dc384ebb183bedf160ab8d0512f977997618e1fe1c526a1f": [
+    [
+     4,
+     1,
+     false
+    ]
+   ]
+  },
+  "least": {
+   "74b68bb418d1dfb512515f1b5b7a8dd10337cc4ea03f38d0ebd605bfde119277": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "lede": {
+   "926f340857e886bb0cc8ac041db2ee3d5b73030baf3417a507a230591fa39203": [
+    [
+     5,
+     1,
+     false
+    ]
+   ]
+  },
+  "leek": {
+   "86dcf6b6726755670c4f35fb4e7cdb92b19e9a19dbd9315b9d963de137d3c672": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "let": {
+   "c8470cc932fdc9990de293df9a74b2ea77e818e0acca4252d7da09ecd5aa21a3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "libertarian": {
+   "6d9912e01acd22df18951f39ac305053d8672919a9fc2a2a40cd22135ac00155": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "lick": {
+   "54f0bbad27f0e7636ffb5ba2b796712f3a0799f06ea1bcf7c88116354043ef21": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "lie": {
+   "333a6b94946539c220f6ed05abaa11724c286017c9ca23f1ccb352ee4bb985eb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "4b4dc757a9ff7efcd76ffb99526cea3b452621ef8088027c002a4392e54d412a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "8cb2af3e5ddcfd141823b7ece804398b419e0dba2119c593d35e7e0899f001e3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "life of Riley": {
+   "74a56fa29590edda1cebd81d8d9c26a2924d451a3c6c382db7ff62feb9cd3db1": [
+    [
+     1,
+     14,
+     false
+    ]
+   ]
+  },
+  "light": {
+   "01e1240c0f5382f8217f38d204869a65cfcd5e9cb6c9135c0e4212693dc9b447": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "354a7bc338e9de8d6ef26741c5eb0ae7836134daf865a3b5c5ab9e66e5b1bbfb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "8e7fc45631769f1bbf055aea5a305fc7d2400b4de6101bdbe30e40629324f09f": [
+    [
+     1,
+     20,
+     false
+    ]
+   ]
+  },
+  "lighter": {
+   "8e0bee74c804ccc22b3627332cf631e12294c9030d1f3c6fa1372832881ded4a": [
+    [
+     2,
+     3,
+     false
+    ]
+   ],
+   "f73ac71e2e6c543f685d1c86bd3012ddcef713fe10479fa6fad94c8493e9ccef": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "link": {
+   "b4c9d22c28b405a53f2d0f22bfe7806894aec6fdf0da091929833c39135dd746": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "list": {
+   "a18e5f32cbd3cc3a2daca48b44fd74517b64601bc48db02feef0d3b4bfab2baf": [
+    [
+     1,
+     11,
+     false
+    ]
+   ]
+  },
+  "lither": {
+   "26fc5bbe6aac334941c1dd5bc535e3ae84c7605db976ea0009b2697b3d09e054": [
+    [
+     2,
+     3,
+     true
+    ]
+   ]
+  },
+  "little": {
+   "ef4b6ec91c438d51dbd90cbfc94925eaf31b9547124d38e053cf60169a1f8142": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "live": {
+   "3ee0275a2eaaade55792126b7dafbe89d687e6fec9706f6d9d53605d1c936d77": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "loaf": {
+   "933b0613fa0424513dbe63b3a2c2180f858c982581fb42f56acdca25d2c0e739": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "lock": {
+   "b1673568b0ac202f71e38807c4fe48029bc8b5b15bb29dd6ea85fc8071b4e82f": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "long": {
+   "5cbaf66748b79f0171cf3ca1bf855cad467e34b8b15544c5c8d3a9a1a84a80f2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "loud": {
+   "531c716d40e6872ae3568d06ef2c3c4ff7e7877ceebbd14abb7d25a4170e9640": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "love": {
+   "48eb37f2a0833da3ad2491d0dfc726aaa174c482186f7ce87c921498ebedf28f": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "low": {
+   "0d68afbf854e2d69fc1642ea77a14c88f0d5fec4ff51164f137b1d3194bd42b1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "luge": {
+   "3de1d2ac0d9a0eb0ccb3325a395deea94367f5e54306726861160124e20caa78": [
+    [
+     3,
+     3,
+     false
+    ]
+   ]
+  },
+  "maelstrom": {
+   "60230e05fbac2d636097e332e327938cec870427c0431f08c4abf05cd9b77190": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "mahogany": {
+   "fb778ef834e9cc6f2a585e15c788267b414588a2dabb5ed2f39ec33be0fbcf29": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "make": {
+   "d2d40ea937d28e2ceecc50bf96ee6210ea84e2d6a367a3dd667cbf43832cff4d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "man": {
+   "5d3824182e97bd003b79ee75864d88bfe1fc3aedf5b149668d0ac4893e65b6de": [
+    [
+     1,
+     40,
+     false
+    ]
+   ],
+   "88a80da691eae06b2be021737aa0ac561d4f1d6e6d9bc1569e28e342de254eff": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "many": {
+   "d3911c278f5f275d572c3f419440a3604c1ff15e052ea3a05367117dd600ea5a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "maple": {
+   "3042afc0192fe9399548427bd6ebbcdfa2e8d81c70ee8e3738ab22b422646bdb": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "mare": {
+   "4fca19c02921cae249693e0a2fcdad57082d53a45997d82bce11c9d4b57316f9": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "9fd0dfa2ab4f7ee9f59ad0c40911646996bc9caf343bf6472c6c4d8dc4199ad9": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "mark": {
+   "e62aebf8a7ad2bad8803b640f00a88bddbf8fa6e24084b6e059902c506352e9b": [
+    [
+     2,
+     7,
+     false
+    ]
+   ]
+  },
+  "mattoid": {
+   "14fe26efb5089c590ab4c968761547b99f49a1143195d92cc30aaf9cc4300753": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "maw": {
+   "5d0a229d1af322bbb39f46250157dbf5ff95ebb964e4d2e9bf6cb6a812c0c9a9": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "may": {
+   "a749ac532446de4fffc15fcbed6e84cb871747de5b7949af581a13ce645c85fb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "meadow": {
+   "c4143dea20d10ce2d2f277e55995522839c34345ab91eb298fab4e5ca40498ce": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "meal": {
+   "e0d130f99b4b98cffaec1ce1814f2bf38b97276f4f5d1e565625e56861368c2a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "meat": {
+   "2cb09f383ccbb64175b3e85cdc590a86f713fc974c76a6515fb3975c54622dd5": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "meet": {
+   "3666fd045c9984b5942dbdefd5560d8a782742940adb09eecf646cd463bbb771": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "meld": {
+   "cd74d009f4aa74ebc500d520f1c143a7d9964c83ef0a959fbdb6dc54a1e8b1be": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "mellow": {
+   "9439daff3d6a180f23f5d191df5f88959fc2711a1052c3f8e2515085640f6b6e": [
+    [
+     4,
+     6,
+     false
+    ]
+   ]
+  },
+  "messuage": {
+   "51a1add59418b79b1aec98a358c74756771f71e7f2835e0428b68d747a1ea011": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "middle": {
+   "ef63afc209489dcbe9dd7e26adfabcd5162aa41a7775e039e2d7490465edff5d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "midge": {
+   "0c3d32cf6eec068bbee1fd657c35f32b5e19fd9ce59954b1864d0226ab7a6164": [
+    [
+     2,
+     17,
+     false
+    ]
+   ]
+  },
+  "might": {
+   "bd622b2b29bbe4bca3f6bde3d7370cd254c347939ac6d3b02ffac98b33c0e435": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "milk": {
+   "2735dd250a31aab4c0d69ccf08ea84ceaa9bf76e1bb265dcdc49c98759c94764": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "minnow": {
+   "dbd49aeae06f890be559fe38cb58e1c22f474f54167ae35919065862ca654bdd": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "mire": {
+   "8118f355186d0b0242d994585ab01f7ca3a8fc9be12fbed415a03cedbf2436fa": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "mislike": {
+   "09ecc3a08359458b6669800e9ec4f3ea5dbcde9356ddc6a72d27b8ab6ab49afb": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "mnemonic": {
+   "1ed4e96470eec126fc0c7172b97b646554a4f1c6d7486c4045216b0115ec459c": [
+    [
+     1,
+     4,
+     false
+    ]
+   ],
+   "629f0773437ab127802a8e9cb071b8b738bc796e10c9258e38cca91a2b631857": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "molinology": {
+   "134c48617700d96bfa860d141e0582f9d944ec84dc794ec6f4b3e18ecf831420": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "mood": {
+   "f60407c641e78dff1a0a2e06fe57668a04992fceafd58412b72e8aaeec2d1f27": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "moon": {
+   "eaa771ae2d1b6e319335190f1c1a845e921ff91a4aff6ea46c0e20d34934d2c2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "moonlight": {
+   "4951c6ef9e6dc839588d22dd195d8286e9d29589dc80ae0248186a058c40891c": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "moss": {
+   "75d1a2f2ae10b20f9506d730b9c7d7f9ba7779ce44eacda43793bc6c6edf65a3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "mouse": {
+   "7fb4641bee0643dfcaa3f375da3eee558930a62803d3030aca6f661f0b9b3205": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "much": {
+   "4669c1c7ba686e9316e6de86f9547ad738b65947bfdbdb8253d60142297c5011": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "muddy": {
+   "1eb7524d732a229568ce5daa7f5e51b37b38677b8c244273f6969dcbbb6a20be": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "murrain": {
+   "964210b6ef6ca7a3f1bcd280473cb3d09d8b548913525f31b2326485c588c1b1": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "murth": {
+   "28b11947ac8fa00ae7cc3619ddb010ce254916313b1f7464c5bfd4c4e8b4653b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "musty": {
+   "f3f7dd88dce5de47f2537eb7f219224f918519a181b95391fa7a7ac42fcf1565": [
+    [
+     7,
+     5,
+     false
+    ]
+   ]
+  },
+  "nacelle": {
+   "55bca2c1f63b31c56281599d79ae1aff53dd9dacf2060e752acde89c12d0c08c": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "nail": {
+   "990788172869d638668d2b58976ab5ccc18d58cd133181bba67025966cc54192": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "name": {
+   "85a4c29db3e98b33df08204d07e0f1196acdd41782a97fc4131763ab586ea945": [
+    [
+     10,
+     3,
+     false
+    ]
+   ]
+  },
+  "narrow": {
+   "ce048aaf2035172dc8bb782b2a40803bbc38ffaf48ca984434104087634919f5": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "navel": {
+   "8af6dfdd2a7e1366a1f873d06a6459d6146c9574dd2a05fccf368c3b310e6dce": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "near": {
+   "5c7ba9b8d1723b4687f00eaad80cd0936933594f7fc6fbb7fc71dc3f203877cd": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "nebulous": {
+   "b6b28c9eb6aaca2093255955aa38c2d8b0e205e974b480f9aacba979349eaf46": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "needle": {
+   "00c8ab0d67ab48dcdd353d4e680fe2de79536be0ba7533e23490604de46c8ca1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "neighborhood": {
+   "6830cb1292e06d1ed7fa8c092b2e1431c5168a006889ad1cbdf605b7f545124a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "neighbour": {
+   "462475672b2a028b6f8b92345752cfeab313a7d1062dd18e100806acb07f6a61": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "net": {
+   "9d41bb8eb4e0431c3944a93427941e8f1a867ec9e8b52c92843b1f7b19761f8a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "new": {
+   "433e9082171c149330d90abdbdfa6fe3ca4897edeee58acb8cd7c96f69cd118c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "nibble": {
+   "9bf94b31e2c3deeab126578f1c5f66ed89ca9c0d8ed84e97b057ffeb6ee37f76": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "night": {
+   "3e46185aa573386d745fd8c0c077fa935e977f3367ecece779686e62408cb41d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "nimrod": {
+   "1bffcc33986ddd3159921caad50df8168d85b30592075d5d1bf8528355ff635f": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "noodle": {
+   "98e1578cab4109822bb2053aabcfb19b4f6df71ca3973af99956d2222ed1654e": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "north": {
+   "c6e2a6b792d9f19968340bfe9920fad98081ab50ecf97664c81af089d275d6bd": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "notorious": {
+   "a1b55c927070845c72c8dbf5ba43bfd7848a14561c6ba1a796ef588b4d83e889": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "now": {
+   "9f248bcd6ffda241f5e2090155f38c8f1619f72b25f96cf149896bc99f853e5f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "oak": {
+   "dd3e3e749b999624bf4704bdfb1599fdae9bc65b5323856ecaee58c82a61c5bd": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "oat": {
+   "473375f1bb1abb081f30384fedf40a1e2d8d040c0c249d7eabce282c30bd4546": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "obliterate": {
+   "28cb019126d27e89142049f0472526b5f40772bb833aa32563d51cb1b1fd2e6c": [
+    [
+     5,
+     4,
+     false
+    ]
+   ]
+  },
+  "odor": {
+   "8a576f841927619b4141aae66fc41414640e01a3e14caa92a1ded0d5e3eceee6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "off": {
+   "892ac4f0bbef3fe1afe0c6f4ff8b37f7298c65b87060e54d421ac0e2f0d01d85": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "often": {
+   "24d1ac37cc1a0a2d6e2cbfa5fcfed4fbc6fef573b5a636433d246a1b8b979926": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "old": {
+   "59a6ee7325d018c71c608cac30261eff7b79abf58903330c795f039671b80db2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "on": {
+   "6e78cd5e5d5d4ea1729795f3824eb08ae5db6c03f75246f10fa66a605f5991e1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "open": {
+   "845a4748c2ac1f61fda01c411a6cb706c532856dbc0455edf611b754157bae86": [
+    [
+     1,
+     13,
+     false
+    ]
+   ]
+  },
+  "opprobrium": {
+   "282d4ec7c68262dab75d457ac74048e2b5b0419ff17d400e8afc4c1a93160f07": [
+    [
+     4,
+     4,
+     false
+    ]
+   ]
+  },
+  "or": {
+   "cc61dda06e091f440ed636ea0d32a836f2709f04e0ba5dbe2b35bc492960949b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "orthography": {
+   "c409b0a2faee9134f3e3808029e31be4d3a99981800bfaa65488c2af7b874707": [
+    [
+     4,
+     4,
+     false
+    ]
+   ]
+  },
+  "out": {
+   "374c53eecf173574b5f66df75e31dcab21ae55704c4435818ab85e2006acda96": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "outgo": {
+   "a64269e3e1d8e94cdfceb3c372a6877253300a712cfd1a3a35310a2d0071b768": [
+    [
+     5,
+     6,
+     false
+    ]
+   ]
+  },
+  "outlandish": {
+   "eaa0cb26e3f33ade3fcd97ba840a82e1b6cf8ae5cb4878f21652e7eed2ec9ddd": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "over": {
+   "f6e09b49771d9bbcee2553e939caff8dd15294925ede1245ecc329b37e2bf5b0": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "overmorrow": {
+   "4459cb52c2cf1a6a9001ebfdbfb22b66a7ed90e9034df58fd21fbd07e69fdc91": [
+    [
+     4,
+     3,
+     false
+    ]
+   ]
+  },
+  "overset": {
+   "cb77e1296d426d9a80d0368dd85228290f28d3f11d9d73250a1a1eb32d9236f0": [
+    [
+     5,
+     5,
+     false
+    ]
+   ]
+  },
+  "owl": {
+   "e5f050ede1e7d86174b1aec353f797b54035b879e6189673621547cf0a4520a4": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "own": {
+   "4ffb1fbd6a785b3d917f717be0dcf2841c109769c9b1e6f9d9a5c1baa6839aa6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "paddock": {
+   "08756ef475f1c23bc3c18b217a653b704aec9dbf5d3e5cbc37198e6b5bcc4f9b": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "passerine": {
+   "51a7d9d69445693c89a2219ab28dcba2338a8e7be1a4439dc6193c86e36e4491": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "path": {
+   "9882ef144ba055dcde5b15e6545c621fbab438ea545569f49b7306812d688a40": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "pellucid": {
+   "594bfc3fd9f04520132151ff92536e7e11bd5a57c0f223bc9ecf71a6151b965e": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "pelt": {
+   "e051acd9f6e351f649d8a60c0cc79dee9e19bd3d37957391659f6a1f02ad2202": [
+    [
+     5,
+     2,
+     false
+    ]
+   ]
+  },
+  "perennial": {
+   "d1469aa3b1444a117207bcf563a65f902d81442731a360458a9843e73b2c160a": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "perpetuate": {
+   "4401cf1d7ab93e52b9ca544e43327c99f923c6a390b738f61f63bdbcb6224d82": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "phial": {
+   "6a13c8ab7191470db0adb9890682bc3af22066008d1480285c4f01c5b90b979b": [
+    [
+     5,
+     4,
+     false
+    ]
+   ]
+  },
+  "piepowder": {
+   "8bdd18cbf5f48a5e6db9078742f5691496c1356d91751317543b7df7af2c147c": [
+    [
+     3,
+     1,
+     true
+    ]
+   ]
+  },
+  "pistle": {
+   "ad71df099bfa9d0ca6ff78912f4e04df44d9b5cb74698ef596e8d511245b1227": [
+    [
+     2,
+     1,
+     true
+    ]
+   ]
+  },
+  "pith": {
+   "342567236a8d6023e91bffe8811d142eae4e39b0627e3d609442628b9b8da3dd": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "plash": {
+   "0dfe47701cb20cee23de4716a2ebc7c2ec2da5b9e40918e96e3012783664c6c2": [
+    [
+     2,
+     1,
+     false
+    ]
+   ],
+   "32c67ee2a335fdf1afc51f59697d7545fdfb80e94cdb57572855d5702f64e8f9": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "play": {
+   "62d00a8408429fead826bc4c57a7474c705b254031a4eba62fdda1ab2dad9992": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "plebiscite": {
+   "629bc8208180d3ed950b5b73aead2c8fc3994bcd36f8d916c14ebbfdb8d7d4d7": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "pole": {
+   "1aeaf8e43d0b075c10dd54454dac8a3cbc48d2885f103845c1974953e7c96b8d": [
+    [
+     10,
+     1,
+     false
+    ]
+   ]
+  },
+  "porterage": {
+   "ac27d1a68ae8038a83b128855de1fc25744ba492d0e2231c0fb1e980ae9f60e5": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "prepossess": {
+   "e3b2e791fe285b6606dd14d28be411273d02519b5158711ad7703f700b99e3fb": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "prodigious": {
+   "0e986a249f8898b5cdb439056ddad03fcbcb6ea0d354af80cddd952c68decea3": [
+    [
+     2,
+     5,
+     false
+    ]
+   ]
+  },
+  "prognosis": {
+   "51f5f120be7aa50e6e31e628320447b67fb6736bc0469f2f056fc7eb3fb96874": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "prose": {
+   "120135f9e960bacc5381eab95d6aae71269045dbc682fc743a142618354a7257": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "publican": {
+   "a487cbee3fbbe5b1335a95a4590b542e04f3723020d286fa2d807cc71e93e8d9": [
+    [
+     2,
+     8,
+     false
+    ]
+   ]
+  },
+  "pythonic": {
+   "f9e7092cd0194ab924251e5edda80ffc4bdfb84b9ea3244d638622b489582e25": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "quicken": {
+   "7d012dcc7a54f1ac355d33f75dace584758ac8d250192cd1bd8a092ac21878ce": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "race": {
+   "bd9b951db288dd218fbc1d791f3353bd1550371f657861c513f45bde7948168a": [
+    [
+     1,
+     10,
+     false
+    ]
+   ]
+  },
+  "rain": {
+   "03f5f785ceb43879ec071e7f0cbfd368d656c9a5e30988c5ca4cceff4ffb4646": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "20305d214aaf3e037b17c93049d2393cb3979ae744b2751405d7b201fa37b934": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "rake": {
+   "16f2de0ca9534a92c23894cf3bfae6ac36c8e001ff94867e28c97a2ae82adc1e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "418760165d457b96ebba09991cdebdaeb91539ae86ec56958c29ab567711172f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "57e49aad86fc36d1f6491050eba5370e55b101546c493406a1ad7c6e5b1f0706": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "619a8d066bc50df2a26c18049feef90e472f2e7fb52b114a7352dcb5798e0f88": [
+    [
+     1,
+     2,
+     false
+    ]
+   ],
+   "7b8ea146f1c33d140a70e90cd41df178d1b65ba7cf6db9640561350753e152c5": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "ransack": {
+   "675c72e061f0d7fe490d8585640482c168ad8d680714692b37ac19c2a19c7e65": [
+    [
+     3,
+     3,
+     false
+    ]
+   ]
+  },
+  "rase": {
+   "76a417dea4c5fbe91474ffcd03512a413ed8d3773ecbb0cb99f5694a5d5df3cf": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "rash": {
+   "27735518e23a799cf50a06f0a0455ec2b6407665093cdea6fc5979eb106efc2f": [
+    [
+     2,
+     6,
+     false
+    ]
+   ],
+   "28fd70d7a01f205c7a5da7cdb53308981d2089ea43c543c1f4b02afb0e3ae166": [
+    [
+     1,
+     3,
+     false
+    ]
+   ],
+   "c6c36e2f3c757858c1efdf3475dd7906da440bdedfc9e9d02dee90ca49722489": [
+    [
+     1,
+     2,
+     false
+    ]
+   ],
+   "e692a5ffd85905ba52efd46e85930a1bb58c36bb6b652adf743ab274eddf1683": [
+    [
+     1,
+     10,
+     false
+    ]
+   ]
+  },
+  "rat": {
+   "b01391389d648062f08ecda493aaf4ed7625ef705799508a5de4797275233870": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ream": {
+   "efcd5b37561ae767939128bc93a40fe654ddaeae410a841f42ebaa9df9d8a267": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "rebus": {
+   "c61ad3a5d75f93481c981f1924263e05eaf734f6c44d58927b208bb031992b97": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "recess": {
+   "050090727cead7443e42c89c1d558c224b5b6e34282eaf73361375ff1e96baaa": [
+    [
+     3,
+     5,
+     false
+    ]
+   ]
+  },
+  "recur": {
+   "718854ca732f400220d418d7932a2b8e39a0343f051ff84265ee53db966cae0c": [
+    [
+     1,
+     7,
+     false
+    ]
+   ]
+  },
+  "recuse": {
+   "92f32a202f8602c583914d446835642718d590ff91a99e1b9967603dfd2d6cd5": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "red": {
+   "b5bd7d0ac29580f8d77ca7f20924c03c7a7f825f8094a79da88e693db3061455": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "redargue": {
+   "c9513652fcf56017ceae169bdac6f58a7eec4d89a3b5233f3edbe110886f6f04": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "reed": {
+   "00d4b43e69b50bb589054eb6279634a4638fa1904ef8f79065c80910bafdf292": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "remember": {
+   "b8f9e0aa14c864edb1b3940b7fb2ce4efd7814df5e64e0dc600d1768899c0cc5": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "repose": {
+   "8a5bbbb5aa8164cc19ea6db03e25a3ff53ddb5775298116526d5ae26220e4ff5": [
+    [
+     3,
+     5,
+     true
+    ]
+   ]
+  },
+  "resound": {
+   "e84e9bb24341baae8a75631845b3b6da3d3ed4713140b0602a948808ea6e2888": [
+    [
+     3,
+     5,
+     false
+    ]
+   ]
+  },
+  "retain": {
+   "ddaa98a46ee13b05d55fbcf95bcd7cf7b822872ef1a0f9791050198f12bb2fae": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "rhapsody": {
+   "3984f27c19b1c5811f3ffec7d695bae1aaedc250fb1cd995e6b3ca8c916821dc": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "rhyme": {
+   "c671f08e399cad63110b568ae079815ee4d2d9908228dc18ad4565c7a9b1ea11": [
+    [
+     1,
+     11,
+     false
+    ]
+   ],
+   "d9657a990b78ae5d84ef4557eed0660deb63e1fd6b6df60da2037702d34251a7": [
+    [
+     3,
+     8,
+     false
+    ]
+   ]
+  },
+  "rid": {
+   "0a4d47a29df26edb0b36e5aaadc8484cbb73e25a4b176e558cf3076130a1a09d": [
+    [
+     5,
+     4,
+     false
+    ]
+   ]
+  },
+  "ride": {
+   "2737a16efa48843430d639320da1bfc1ecf0c2b36196f4b932576451e2176850": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "right": {
+   "30d5a7d93b8f906d56a72b1a270630dbf82aae7be2aebbc5a1b6ef634185cc6c": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "right whale": {
+   "15ad32e6db95d5e13470b6fd779ba92362e1765434889dcf12f6cf85b58e2930": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "rime": {
+   "82a8dcb236fe24d33ddfa5cc0c5964c6c88ec6b15b13911c8f6b4548e184886f": [
+    [
+     2,
+     8,
+     false
+    ]
+   ]
+  },
+  "ring": {
+   "1732f8a3ba24dc6e78b09752bc614a295e56f81b0a50224acdfbc8d1fcb0a2f9": [
+    [
+     1,
+     6,
+     false
+    ]
+   ]
+  },
+  "rise": {
+   "ad4b948e19340b3b1b4932c13b083efafc4e99ec72eb1cd22c28d9399d19f464": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "risk": {
+   "4969a9e831d83b04d4a6a90211525aa21dd0a7103766e0c382f489886b3138ae": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "robe": {
+   "cd3ab4cc7606d3d2a370f90bd77314beef112591c3a0ee41a0e3c494fadf5df7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "roof": {
+   "e7e2c050559f509e034d8dd11ef8909290d97a76d76d804bfc4c01caeedabb62": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "room": {
+   "163a3bcf292b23f2c76d05e464a2a77394eb307782c843c190804e6c3b8a3871": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "rope": {
+   "57d3e4f2f4f8588eee1a7360d496d1bcf79132a191a925deb7e3d824c1d65504": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "rose": {
+   "5175a6cd7af5eca82798284e0b92cc901bc91cbfe027754575a8f6acbe9a58a9": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "rover": {
+   "d852947b9dd5b7d578f3650b124949ce187c3c80890a814979a41bb47d446d14": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "rush": {
+   "781fb51821313115ed78617f1128d98d0011dad99f9d43d07dd40d9b154c770c": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "sack": {
+   "9bed9728a6e2ac57846b887ccf14d8d35fe5249dd12d47227e2c9fc26bd7e62d": [
+    [
+     3,
+     4,
+     false
+    ]
+   ]
+  },
+  "sacrifice": {
+   "979eb5368f42b5b8efea7221459743d27762f46db1ad320e1151e2bad91e6dcb": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "saddle": {
+   "0583de7591d5d91aa3ba95ca96925fa9c915a94f6f1a4f4aa493bf604c7e5beb": [
+    [
+     1,
+     6,
+     false
+    ]
+   ],
+   "26a956bb750e09f1e42fadc0254b0868146525d4b8f3b7a277e06ea2baa90b00": [
+    [
+     1,
+     10,
+     false
+    ]
+   ]
+  },
+  "salve": {
+   "5da210661476a456890b1e0fa9e4c4fbb33397b8d6eaf0cfe7d7986188beb10f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "same": {
+   "fb9694bac207f9f109aa6f3dc5765aa65674245e73ebfca442b4ad83bed35155": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "say": {
+   "e4b7b178518e81c23aaae074c74f317361a2fee552248d97a95fecffdfbb2565": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "scathe": {
+   "c487fe4930d6c1246ab102a5e7a1c89b2834044d4863bf992668d2ed0b6f57c6": [
+    [
+     1,
+     10,
+     false
+    ]
+   ],
+   "d08346b05b384c83c2bfc8c320a0bf318ef8f7bc817cdaefe8dd6b4b8a73b211": [
+    [
+     2,
+     10,
+     false
+    ]
+   ]
+  },
+  "scourge": {
+   "7a346136db1b173616912809c67a3e41f62594c9e58ea0e684d913931a3dff52": [
+    [
+     5,
+     1,
+     true
+    ]
+   ]
+  },
+  "screw": {
+   "fdc66c2a8dbcd15052c1463807b08ce1b24be7baab9ff5e29fc93f9c7309d567": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "screw the pooch": {
+   "cbdeba7c0274516a6f9817344a0ec774edfa016b334d19dbb64a1c410af9f9e3": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "sea": {
+   "326fb5864748778c31d500cd3f75c110b2e5e22f9086aa9b9b8e316391827cfe": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "seat": {
+   "300672bb2160bc924f312d3c40e8ebd7a19cef692a1fbb82dbe53f085911b29b": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "see": {
+   "620f670aaf1d6bbb3517274efc544614851ceafa69d63a65939c53bd98b2bbff": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "seed": {
+   "e5161bbb03348623fbe254e2f967326fb31c8b8665fdc9b2ccdf67fcf3ba8077": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "seek": {
+   "349673474dbc5fa4afca357b7a82d9f7244696f10da7040fe6695a7bfc7ec014": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "seethe": {
+   "22a054988f3fcb65d912727e4a706bff29e8d7b245fb144bb5ce80f0a74b682a": [
+    [
+     2,
+     11,
+     false
+    ]
+   ]
+  },
+  "self": {
+   "2d5feb92d31bab339c3d39f66949499a885cb2ab183694d5ec7660cd9895fb8d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "selfsame": {
+   "e4015fd217bd7a7ba1b0ef0dda549049b29c6e4e0025817e77ff74c4bf3a40d5": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "sell": {
+   "9d5e5c2e5def2d2eca68776c6dd6f599c819ecfb718f6827bd1d362f78bee4c6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "send": {
+   "232d08df5910024f236c11a87bc99190e353f54df815de577785e156de9dde56": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sewel": {
+   "8066a3b514a711bc6dabd1807a8eeb02ff87a399ad248de1acbf1ee11ef2512d": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "shabby": {
+   "280fb95e24e71d7ad9af5ee6f82963b7645ce4ddc8a31890e6851aa40173b328": [
+    [
+     2,
+     5,
+     false
+    ]
+   ]
+  },
+  "shackle": {
+   "fe5460b2b6e78fe2c60f4614e31864a21143ff1fdb0bff074e17b8d97f5256b5": [
+    [
+     2,
+     5,
+     false
+    ]
+   ]
+  },
+  "shadow": {
+   "b0af332fdb25e198f8947aae33082c82d5939dc2cebd684943110aa3798a9a44": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shaft": {
+   "75a542dc8a29c4208eef4cb20fa0c5324b66657d96a8681b8d9461e51f7a0116": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shame": {
+   "cef9487cd705ad4fa0cde5e3f0eacfe9649b98568faf051e4f9f0556d0583e54": [
+    [
+     1,
+     6,
+     false
+    ]
+   ],
+   "f67e2bec589860cda26900efe15474a2c00cde2519f84492c75f66b160ec3b99": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "shank": {
+   "bbe906294b070f779e01fa874b0892f965ec2ded710429567cc003bb98a779c6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shark": {
+   "2d7f88a707243c5c47ddf55719d7de62b917241866da06c4ac3b29fa0a4afd0d": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "sheaf": {
+   "7197f4102c10b2269f5f4f92128956644009119e8e30851d15d479bd6720e052": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sheep": {
+   "6dfefd02b077121e10f2bce6576f3baa3617472f09968361ff75f41234b2751a": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "shell": {
+   "26178c512d8523cf98dc26eb6f899785dca270cf285a7c093b1ea58ecce6e842": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shenanigan": {
+   "8733c1e772d708b2a419f8edd29e479696c0a6563635afab73f83ddf6e25fb73": [
+    [
+     4,
+     4,
+     false
+    ]
+   ]
+  },
+  "shield": {
+   "1820fda9b10a25f6dd450a39b1688dc30352459b447438f4c825f87a78a8c23a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "ship": {
+   "ababd851b54c421dc1fbd502b7643ccf378ba6257845680625a9756c988d416b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shirt": {
+   "2f24bb14fb5c70dfe0807c163a85ee9efcf4ce898aa1cf382fb6887c36accd5e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shoot": {
+   "47e98040274cf1f40ca3e1600c50e36c3950dd9d36574aa8604b33aaf0f94b29": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "short": {
+   "604fc3145d97c9b4179364ce4040106a7f3c9afacef3e53a6ca6bf120c1e342b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "shower": {
+   "1f43b330857b58a902f6096f6855df01df08a3eb1d085979ba39ece60bad7302": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sight": {
+   "c1902e63c4f59f28ff2007475e2309023877f18df389d965481b843b3d87a72e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "silver": {
+   "97d413aaab0124ab50b8683c152ac8ca83a9e0f481972497d8f1008bc0a47aa3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sin": {
+   "51cd0f2bb15dd1a99c6e221e38deeae4c9edce797a9baddf6e9ff8c07cb89be7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sit": {
+   "19e1fd45be3e0405cd7864abd2e3d968c04beb074ae2c02f05f3067a70792b9d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "skein": {
+   "9c04ba0d13a711e7f5f848ee46c11a94fe72b9897c2c0772e987537dd5b58d0c": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "skirt": {
+   "9670f53169105d9ee7c7689e9f5639c5c02965143af3a755ee5cbf7b6c9fe150": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sky": {
+   "355cebd29cd9b599e68b79d76d3812ff57bdc3a76507b1b5da433fd1d02007a4": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "slay": {
+   "c989e4f31f3c86e7c16cebda00d466f5d27daff2e4aaf88ac1f4e8dd1b6e82a4": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sleep": {
+   "1c94f87fe3ad13bc071bfe1b9c0f18d2bde10ae02b993a169cdeb18d5465b3c6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "2e3c1d1f5bee813d5d102a8cf9be532cfe437d1281e7b9cf807de3da15328363": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "slow": {
+   "8a926d0187ee686b273301d238d99c532b12412835f4fcf4d2dadf1e61ca931a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "small": {
+   "a73f429823135cf4995e79bd11cc90bcb2266537088872fbf2c38e6f33f4387b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "smith": {
+   "baa1adcb5e8e0b1452425284cdef3161ead34a88660449ec079eff603d1f09f7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "smuggle": {
+   "feab31f3f6545eca55418f3c740a0f11c9fbb0b70339cef454269bc1ccdde2aa": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "snow": {
+   "6248a6168cafc73eb72f8b8f2b40136920cf2ef7b6bd6a90d6765e61223fa690": [
+    [
+     4,
+     42,
+     false
+    ]
+   ]
+  },
+  "solvable": {
+   "fc514ac71247e6cc941f5a65af6e762f7f3a3ab4a8142077a3e963296ae7a151": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sophisticate": {
+   "ce2fde04b3ab3a7b71f4e07db3fd3eda89e46699fdce023df49a6b8c1373c62c": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "soul": {
+   "0e3bcbfec1e65fb8ec451e8dfa2783d0e382709e838fba73ae7aa7ba7e164479": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "south": {
+   "606ab6c7b5d30ba97cd200f29c77b40499056923fb2f77f94f9ab6457b73465c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sparrow": {
+   "0cf783c6b93505072c355e90ec9f635f3407c988b9d0fffb75ed9f64385cd217": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "speak": {
+   "9142df1f1bbc1a8d5e13edec83ed09f05592a7f86cb92f430a7ce799bf60f3b1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "spear": {
+   "14d1d3d64b7e20399c0c15f71e7a966c24d5e5cd95c00bcaa19920f1cd9aff5e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "spin": {
+   "c3d013c1ff20eef2109aa5617e9042cb79f73defdbcd2cf3872fda49beacacdf": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "spring": {
+   "e5e36b999fdd76d992972ebcd5a5f889ff78a290d49350cfb0d87c1888bfaed4": [
+    [
+     1,
+     10,
+     false
+    ]
+   ]
+  },
+  "stalk": {
+   "a01ef3d44779853117dcd8897287f163ad102b910642b8f83f76ab2576672a56": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "stanch": {
+   "9da42b71bdad82c152065d619cdf566436fff800eac9b128b1164d94cbea0547": [
+    [
+     4,
+     6,
+     false
+    ]
+   ]
+  },
+  "stand": {
+   "23cf8e894ac3a7cb1dc3a3a8723e68c7af022887b8838459ff8b5a31a3f8dcd6": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "star": {
+   "229bc338db7b7c36bee278281c218d6e83c7deb5c1d6d7b946e1c8581591d6b3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "staunch": {
+   "a96b0b3ea2a8287b4ba09f3a052b346b402314000f5e3ccab9604b8b5bee2605": [
+    [
+     3,
+     4,
+     false
+    ]
+   ]
+  },
+  "stead": {
+   "48d20b143bdaa71025fb65b77a73013816cec73ad7bfaebf4dab424178870617": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "steal": {
+   "f09c3a253ad10236f9f1362f42af9bbf40fbe03898259448c6a40ec69cbd0995": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "stem": {
+   "914ccee492e0ccdd3a6649c4542019102aa87116765c4ac683e23c0300d511b1": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "stick": {
+   "89af996662e4c2eede439b0177190ecacee4f966616d20acdd1676ee3655a470": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "stipend": {
+   "958b8b4b1e469d6db6503975b700d769d660c1f1771bd864ac5ec4b275b4c5e2": [
+    [
+     2,
+     3,
+     false
+    ]
+   ]
+  },
+  "stone": {
+   "a2a9f5c9a4d5c56772c872eaf3954e9a90907c836d7fa387f974909999c914a2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "stool": {
+   "bccdc30c2bfd4d00fc5e851f6dbf66cb3a0b641d27b37cf6eea452424098cec2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "stop": {
+   "e56425074a0bc40fa9720db613e06da1bdb14c52d2155e3ff3a05a71c5494301": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "storm": {
+   "7d9de38892b8a2d3f14a2580661c47ba5e528eac54db3a04bc1ce0e988cad421": [
+    [
+     3,
+     5,
+     false
+    ]
+   ],
+   "f292d3fb53f1695fd25a35b42efcdf555e3cd47ceb3acff6efd925e06874b87e": [
+    [
+     1,
+     10,
+     false
+    ]
+   ]
+  },
+  "stour": {
+   "052af4afa00949f0c273b10081ab26e04efe464c3ba8111c61434bd782bacdff": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "stove": {
+   "b2bbf66187a2038d09648e6a6230c102257e62f2683cf127bc9bf0f30623cced": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "straw": {
+   "e3a99fa180fd83ea055bac7309e733cea7dd6a8c3e69c42d4ecca66e6a12c260": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "street": {
+   "38a465c715762c50befa8cce6054194dcc7d5659b3259678930fd036450451fc": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "stroke": {
+   "5b19e656cf5c4f20e03ae5b7532bc8ea02031517f88d37f279f9f1508b93e8e6": [
+    [
+     2,
+     6,
+     false
+    ]
+   ],
+   "bdc204da3b92e13c2d21e7b06a76b613013cd07cc71d2885c07f70ebbd846915": [
+    [
+     3,
+     3,
+     false
+    ]
+   ]
+  },
+  "style": {
+   "3105ab7b398ace982facf420395fb7228c76b19d2240b92351d6d9f853d4680f": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "sublime": {
+   "add3520b75cc15f6a05d384f1ef788a1829d5d53e8465137fdfbb01033f0b397": [
+    [
+     5,
+     5,
+     false
+    ]
+   ],
+   "ec1bae26dcdca0301a5d2b9c8fbde1231f4f3bb0188772a37cdb8563820f4084": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "suborn": {
+   "103def371e3abd10ee5c9f18cf3ea3d7fc7554beba097d686d438b75fa00f133": [
+    [
+     3,
+     5,
+     false
+    ]
+   ]
+  },
+  "sultanate": {
+   "590251d80b35be0d70615faf63961508215a7f7370292010bb39d7786a4978fc": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sumptuary": {
+   "1b9a90ad4263e94ea952baef3a904643933e2ff42fa4d4d4593fd69e2ac55916": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "sun": {
+   "8a80e69d1903952eb6e1603c85cec99af6499d1b4ea6108802df8ba0931754b8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sundry": {
+   "6e37c04fdad0cd90a5d63da1eda1be04edc3405ba8b9aa8295fa138692ec1c9a": [
+    [
+     2,
+     4,
+     false
+    ]
+   ],
+   "b4e1eccf32f2a6cc5d159ec342f292ffe12f3444b9eae2a939d7560ee90b221e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "swath": {
+   "14a95b8b51b5ec325c0352b5caa3ed9c972078979759e43c8d1621bd936ff2bb": [
+    [
+     2,
+     6,
+     false
+    ]
+   ]
+  },
+  "sweet": {
+   "3dfcbc9beb45ef6223a50a006b1b02fae9ee4a3728227cf1e4eb1e826f1f435a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "swim": {
+   "abc6c670f6bb87062d8a7c5f01db157f235e4721a584214250eff8c52b2d4192": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "swine": {
+   "74ee54f37e921c7c5e6c2b6f121ad76f11e563751ad93d3cbfc065b6fad12ab9": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "swoon": {
+   "e75b74ba1cbe7a483381d58b890cace00418101e2fc8fd6ab419246bedacca17": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "sword": {
+   "862903ca941be1ff713a334afee789dcb1de8811b0c4e2260a024f4a03dc0306": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tail": {
+   "39a0e628d3e3ba2c5bda3f168cbe57e4db5b065faf7ca83b1919106d032e1989": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "take": {
+   "8fb2e5d9838a07f256786b8d8e5b49b7640ea1a389cc770b35a26231e50a28d1": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "talk": {
+   "522910613ef7fa0b78718d3f9bdb9b23a3322818d338a8b704b5054081ca307f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tap": {
+   "7a815b0e33defc8f16d172ea7f71d0f11c1d34ecbe3da86913dbfc7201800cbb": [
+    [
+     7,
+     2,
+     false
+    ]
+   ]
+  },
+  "tawny": {
+   "c49cad61f1304696d13b2f1a0f1d0d0ad5f81e4270d1f2aac2440ae8f1c3346c": [
+    [
+     3,
+     3,
+     false
+    ]
+   ]
+  },
+  "tchotchke": {
+   "a2133eceb1308e0acc38bcd3f6aa14aecc2d657700f8fffda86cfdb34a966784": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "tea": {
+   "38e8b557bb77c0b13812362e8c69eb0a8249d72ff8ed0aebbb53bcecbd902037": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "tear": {
+   "8ef87541dab7c3d9db5fc8666473d2458d2cc19a6aa8a8cc02aab81e34ae979d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thank": {
+   "2e2f0e6449994cf102f49658a3affdbc4d4e9f25b0d0bd1ebf32b3c7cd5ef0e8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "4ad8071662b1697040abe38b122520d4ab9ae76ea027f54a7c71e5d3acc06559": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thaw": {
+   "6a2c2b6362a675500a063437d113ba7806211e08f5ab8cc7f8828d4368da6d20": [
+    [
+     2,
+     7,
+     false
+    ]
+   ]
+  },
+  "the": {
+   "9f1e64656654ba8673b73e6c3a262600d410958c3896e15be40f97915856bee7": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "theow": {
+   "5c93b99a520713465a87a300c861c3143711838afc30f5a2e2d24fe46ee9c468": [
+    [
+     1,
+     5,
+     false
+    ]
+   ]
+  },
+  "thew": {
+   "1ad477ef6a3b2b2b671246ce2fb6625a5bf4d9897c7ad4e01ea52c5ed76ba760": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "thick": {
+   "ff189da1d92db2b546bd2ff7c83d25b248e2ddb89eba95675ed9fc42a382f173": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thin": {
+   "93a9e5c5b8e36cbe45055fa4986c79b15c0170187896dd008b4b7c783a925576": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thorn": {
+   "6e9f4405338f4649f8810b5e8c802b0a73d32108aebf54233e4673562a3c8ac2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thou": {
+   "5079e99e5ce0401a68675ceea5f150f98e29cd08f47579f8f13a60ee91591a1f": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "thrash": {
+   "d982bc5b8f80779045c7602c589474256e82e4994e3478c72ca9092e0f1716e9": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thread": {
+   "aa4e2cf80aaf6dd2f25bf6174d900ccced2d7bc907363f2534491bc259a3b611": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thresh": {
+   "1dd31fc17308daadf3154186ebbed2a26934af43aed1ecbe67a55dbc8cf6df53": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "through": {
+   "fbd7ca30f7c5762fdd4ee9aabf9ce0c6c4c4968588f5ed41b1c8400b22b5109e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "thwack": {
+   "7451d74d2af1ac14ba9a824104ea8052b7560d438a98bf5a7f07eeee241466f7": [
+    [
+     4,
+     3,
+     false
+    ]
+   ]
+  },
+  "thwart": {
+   "75726145974765e1d51bdb35ff36072aecb77daeec4ff93251a97e32b7c11880": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tiff": {
+   "3b0b48c1c8b86d34b13a7bcb5486741e2b54f4ac607c3be071ae557762f28fd9": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "tile": {
+   "4d89e16369a2a2407d2d47958db714582842037fc6346871b7eabf07160e6998": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "timber": {
+   "fa91d84804d5eb2430a238695fc52bf6b432582117920702367f26b5d322f455": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "time": {
+   "17ea8d904f68e5f171f5736242f794cb770f8d97a6d86e1f82475bc363bf4b05": [
+    [
+     1,
+     8,
+     false
+    ]
+   ]
+  },
+  "tit": {
+   "92acacd064aa19581032f9c1781727a1ea353babaf5f7fd5b18e06d703e683b3": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "tongue": {
+   "33116248d77a45304ffbd703763220c50dd6631aae30d6ae4204cd6a91222a32": [
+    [
+     1,
+     5,
+     false
+    ],
+    [
+     7,
+     3,
+     false
+    ]
+   ]
+  },
+  "tooth": {
+   "db0fd2b506344d9e972784f4670d0a2d0b9a43c792aeaf62d131f568b46ce71b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tort": {
+   "766da6d68d6ef8edc4cddffd1cac9cb6648fbe2be9d56795022caa67032fe931": [
+    [
+     1,
+     8,
+     false
+    ]
+   ]
+  },
+  "touch": {
+   "879eb707b3366d8ad2e9d1e092b2fb76588ee0269e1501b789f76e9ad7b7a35f": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "tough": {
+   "747985a6f14f1a84bdc7512e5e369614e5c6b7af4928aa3ca314a5937cd62f29": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tow": {
+   "e6909516bd7694a93d97b01a6180f30e1e998b4a52067bab53870988e43c078c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tree": {
+   "22f06016a98470bfc09c3f76745adacf1cb1aef5060cbb6665531f7a0e01ce25": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "trinket": {
+   "3f8b5a2f327801cdfa214bd7192fb86172fc13ac20cc3773fb3aee38e44406c2": [
+    [
+     3,
+     5,
+     false
+    ]
+   ]
+  },
+  "troll": {
+   "644a5bdc949871620e1c174027ebea1d393fa011a41b9bd18a32f3745cc19aba": [
+    [
+     4,
+     5,
+     false
+    ]
+   ],
+   "fd909c6a973346f895fb68e6529e36bfccbc179fdba171bd37d4f1a0db46ae75": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "truant": {
+   "304cdd97ce36b6b4cb6416b572903816d689c862950ad71a6b00d1b5bb956daf": [
+    [
+     1,
+     8,
+     false
+    ]
+   ]
+  },
+  "true": {
+   "094c14d15a4b2f405d90053107b2a134066fd6cbdaec7f7b676bd578cf18da73": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "trust": {
+   "35abc4b91c5e00466d39ac4e3a0611b0389cef92ed0f7f4cbf9ac1fe3db9f1b3": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "tug": {
+   "fc4e3412cdbfdf39ed0c7215a3c7f79d6e3db2a834624aeec4f014c0bceaa25b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "turf": {
+   "a29679d882bae4879f7df5e1f039e55b8d55423cb2214dd14a6554a3d8de88a0": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "twentieth": {
+   "86957f542084a0a60dbb1c839891cd997cd6176024be1a758ad7d74a1b77643a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "twig": {
+   "d25cf94805990d94f3be80311e56e3d9c34d4f984e828fae42ad3c0685f04e71": [
+    [
+     12,
+     1,
+     false
+    ]
+   ]
+  },
+  "two": {
+   "f73a48d570d50152996f1c0b727b150f44debdce08735a5612a2d7480b3eecaf": [
+    [
+     3,
+     2,
+     false
+    ]
+   ]
+  },
+  "unctuous": {
+   "a9b2fe16ee7ccd3a7b753b48958c17d4e663a859471170467299700020a34e78": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "unravel": {
+   "b67ab3ca3b7f604f6261f8155a3c1c0e9388dc0330fb12b681a475ce0a063988": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "vaccine": {
+   "ce7a339e6e1f9c02969bbaaebab7a1087c8b3905311b6333ba286a358da8ba50": [
+    [
+     4,
+     3,
+     false
+    ]
+   ]
+  },
+  "vaporous": {
+   "ca5402867e9dcb734cb94e3133176e28f57c9ca6da7461a41b38dec993f587cb": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "variety": {
+   "fe11e833e48f3da70e3924eb6a2a63094b91face8ff0dfe422d46b54d8cba4e1": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "victory": {
+   "3aaed330f2cb85d58071187d1e8a0995bd2776cf0cbe5215c20985b597f1e9ed": [
+    [
+     2,
+     2,
+     false
+    ]
+   ],
+   "8459156c60c7e073ed4f0351fbbafbbc6b85b517cc222cc7ac7c0fd2968ef115": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "virtual": {
+   "82690973620983f65ad9762ffca6e38cf69dbec19a90a399196741d57ba2b74b": [
+    [
+     5,
+     3,
+     false
+    ]
+   ]
+  },
+  "visceral": {
+   "446b55d89cfd7f8a9db80bca8c11f00632c7ed93c3c96393f242cdf19e97678d": [
+    [
+     1,
+     3,
+     false
+    ]
+   ]
+  },
+  "wain": {
+   "ed434527dd191d1c7a623e3ac2a7ef5f200c18aebcf4834f0ebcec679f64fdb7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wald": {
+   "5016e65323cd80756c7a819cff3afdaf704d20339dddb45686586ef62a8f0a1b": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "badfd4a44e2c4ad7b4ddfddb320172582205c7b8be6adbd6210d5069c5e9531e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "walk": {
+   "cb0fb17f487b33394a2c46e9f9f5132fefb1b5baf7fdbf21a237e2a22c7aae7d": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wampum": {
+   "b58055d1844796263b98a8255aa0520ba5664c38bbc62272275c35dec50de0ee": [
+    [
+     3,
+     2,
+     true
+    ]
+   ]
+  },
+  "wampumpeag": {
+   "8fce3c67209715984793a3d8601499af2ee20969d9af13ffd121648be9fe1135": [
+    [
+     2,
+     1,
+     true
+    ]
+   ]
+  },
+  "wane": {
+   "d3d521f888cd1128fec1e2aa778211970cc6019ef557e57e14d092b597a4f142": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wasp": {
+   "fb90cc7c425d89fd35b118021c7e5910136e2f7b6c95a51e9aa170ebcba07001": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "water": {
+   "0f714e00f25e478aeb463948e134bb93473a6fc9cb5268c4200ad1fbab450abe": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "bb345d7cff5b6f989f1c74200c18dc3e0a85a1778d7898ae3ce70809cc791f7b": [
+    [
+     1,
+     36,
+     false
+    ]
+   ]
+  },
+  "waterstuff": {
+   "bf4e8888fd14bc565b07eb9044cd4878dd69d0c1e837a6770b9a99d83d3720dd": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "wave": {
+   "80e52febdb5ae0d08ee49b705800b5e544ca6bd5ec40e0cbfc593c11cb5865b8": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "waw": {
+   "e494193f05c311929a8861e2e3be2d38fae3abf9e136536b744f3eda004fa9f1": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "way": {
+   "6d56d54b9f5fd00a9f9ad9f02880b2ed73b0374f832d337364a39356b56c0e57": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "weak": {
+   "d3f894a6a2a35a83fb2732db8c0f0e194994ba22dc736f8e2be7fe90128ebfef": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "weaky": {
+   "3e525bad7fa96f32661528784aa93fcf3fea54c6c5159c80c062604920e04417": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "weald": {
+   "553f98440b484117d469af8c0037ac42c45a46f764a48c24256c38c4f37c5799": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "weapon": {
+   "2da3c53dfcfccea4f08ba2ef8f4112955baeb853cc8917a87a6d458c76f67f2f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "weather": {
+   "b0468cd87d930d0ac86aace95a655249d08f48ceef830be9b40b737091db8631": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "weather-gaw": {
+   "181fdd902bf8bcc00926065f976bf7634f75f31f2165005e8ce7bbc403752be6": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "weave": {
+   "53d4d8597d58cf5b60fd95d82a901e15fbd3426f0d344445f70742a123c9dae7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "web": {
+   "0a1898142b44301c9ff9b2a2dde960e9b911854d9482926ff558b55e041acc65": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "week": {
+   "bdc6891b4a0d813d622afb494ade3a52666e9cd2fee52c853ade9f8b24bb8d02": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "weigh": {
+   "3399cb2871824f8a724d3550f7c4d976648fe10d99094926a64e23b1ecd3dad7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "welcome": {
+   "58eea4da4397cc0729b188bd31c31809cba98f4355557bae9e4f0c01a6d5f76c": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "well": {
+   "fc525fd5113b9ad2da12da6a784ff98e2d889822e7738f1befa0b78c15f76a39": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "west": {
+   "be6f91509ce5e54c727387b103a76f3c9415432bdaa91e6e7d0379c4ac932b6f": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "wether": {
+   "7d89f0e0e1da5696d516695afbe65dae833992418d9e4a0f0e4bd3c8ff5db749": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "whelm": {
+   "994f61d4b22dd51dd50ac148ef24503bbfcf3852f655ae7e902dde995b1eca30": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "whet": {
+   "2092ecdd84d62e6699ccbd4154e98aebad3f2d4537d2c51808a3d33f36ea319d": [
+    [
+     3,
+     4,
+     false
+    ]
+   ]
+  },
+  "whilom": {
+   "73fc96ff94a20a64566a9fa8c5f09a49d029291a13aca343300d404c1c02dae4": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "whilst": {
+   "6d059a276f7232bb0c70c8c225d4c2aaebac8ad48d95798a6c73297e984cca2a": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "whisk": {
+   "07dac7bb76893c7c83c66ba4672d55524c2d24de0c9065c81597661f3da47915": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "white": {
+   "369c722bdf36aa42ac15a73867070391cd707049ac0140628fe8d0d1400fa763": [
+    [
+     1,
+     13,
+     false
+    ]
+   ]
+  },
+  "whole": {
+   "27b340062672991c0bab3797638c40c9acb6f941d7436a7aa67d967dba99075e": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "wick": {
+   "1bce49d15e470a216b9fa7aea424650573927acd05252fa177c0f8d0fbec5d1c": [
+    [
+     3,
+     4,
+     false
+    ]
+   ],
+   "e2a7b32d563bfa9c9672eea4e1f0f34a416ce4d0798f0c439718afafc2603d2d": [
+    [
+     4,
+     5,
+     false
+    ]
+   ]
+  },
+  "wide": {
+   "ba2724ace392bb5f41f8b6f7cfcff673f89211d0f12f17592f4fd6f19c809f46": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "widow": {
+   "46d42acb781a31838f6d08d68ffdf409ed075c1bdce87f958aa328ef8187131e": [
+    [
+     3,
+     1,
+     false
+    ]
+   ]
+  },
+  "wife": {
+   "ec53e602ded3d9c9018aa6e514529be3ec24efa2dd05d15262d65d5d58456bb4": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "wild": {
+   "5f1f2a7adca4c6df8f63a5d16adf2a9c823e4007a59381e30a123ed327e78214": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "will": {
+   "0b3de4434b4a0d01cbbf71cb394c88cfdded470be3834a94ac8299054bc3779c": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "win": {
+   "ba9730e077672173a08e2f0e7daadad6fd8982821e3fad94ad733bd67f685875": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wind": {
+   "1d36391f0df345bd331e7b781c7ef84b3dcc8c91fa71f27ea9d03bce3ff75198": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wise": {
+   "457b61a8405858ef6b426ed3108e178d2f241d58a3e7974706d2b3e4aac6cffd": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wit": {
+   "1536aa05f892098af8d6cfe055fe45c61089dcbffd53d11b7c707e11b8939298": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "4e8e372cdcf724385c745ce5ce4bcdd151fb2ceed295a8a2893451d952b90a14": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "withe": {
+   "796cdcfbe84ec789b1a98be3ea0862a60613f074f4a8d481b40f6eb030f9b864": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wither": {
+   "35f151bc5cb45f63d27b67b009bf7be99bd54a263dee4e6b23f68d6fa8b5ff83": [
+    [
+     1,
+     2,
+     false
+    ]
+   ],
+   "37ad6df53aafb3fc2f823c171ba05f45748f6fb2f61b434d6ca6d04370ab5876": [
+    [
+     1,
+     1,
+     false
+    ]
+   ],
+   "cb7fce4aea6b38a7e3234996b154f4492e88be35cae4fe83f19d6c658bb70b2f": [
+    [
+     1,
+     2,
+     false
+    ]
+   ]
+  },
+  "woe": {
+   "2e7fb8212ea424d6eb0999e35804663a701c15fe972a33a4ba746eaebb4032bc": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wold": {
+   "9f71a32c283d523d9287ad8f956a86277d14d5f5f7e403e933adb0382a349450": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "wolf": {
+   "4f8dc65b54f8721accca4440881133826257f1876f459b3b2934b9762fff72a2": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "woman": {
+   "b24d45cc611ad8407a8450aeb85f3ee8c44d17f7370360be988be2e5a0f7d781": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "wool": {
+   "01a7b90465443b586c61a4be2aae1523df339d1597df7301e76008ea0942bd63": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "word": {
+   "e979b8ed30c6334ccc6001f1bc704045ba505d521e3a6687458c607d14217470": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "work": {
+   "534ea7633df20cd305a25a4de6c8da3b65f4b480202e126345dc47dd02fcc50f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "world": {
+   "7430e73dd491a37cc6833d9854fe7eb9496a56d5fb6b72ae4613a35af3596fee": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "worm": {
+   "8e1c74183907e765d282895f02756c90023f49e46f0d78ccde554017cfb8d39b": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "wort": {
+   "2740e01d19a11334cb6ea69257795059a8dc52eab34df3ffdfee095e63526fec": [
+    [
+     3,
+     4,
+     false
+    ]
+   ],
+   "4f03101f40d2d105d9cbe88d02b8e82c92f7298f232334c7ec795f3184cbe326": [
+    [
+     1,
+     4,
+     false
+    ]
+   ]
+  },
+  "wrangle": {
+   "e33d496b57ab634775ee55f85c6aaa72f134822dd8bc35f849a84b0f7d8b5a67": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "wrestle": {
+   "919e5c44c73744e42dd998b8d816c4942002a368d60bcc876d3ceb632930a792": [
+    [
+     2,
+     4,
+     false
+    ]
+   ]
+  },
+  "wring": {
+   "afc79bb451bacc564c4635f9af67653e29423c4b957963f6fb0d9f9877869a4f": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "yarn": {
+   "95b7e98c1b9c700dc8916cc0810e490d62f3d1c0d3dd07997e693204ba8005f9": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "year": {
+   "8927cbcf9c1c588efcccb3911cc2b094b35aacdce92e7873fc8e7e0f265c290e": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "yield": {
+   "8f13408b3d91a2bc4e27c1990f1c460b56889b409501cc0cfabc355b93da4168": [
+    [
+     2,
+     2,
+     false
+    ]
+   ]
+  },
+  "yoke": {
+   "8ee3c664da61cb95935a8ade40d2418ce2fc968806483229a54a4aae624b0fcb": [
+    [
+     2,
+     1,
+     false
+    ]
+   ]
+  },
+  "young": {
+   "be83e01430b589b4b57fe4e743d0715dc4f34d92f88255e08fb16b68bc81cfc7": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  }
+ },
+ "es": {
+  "henchir": {
+   "e5fb93e7a75ec25a5532643396d70ce59b37bfeebf23c8476d8a8326fdd24b46": [
+    [
+     1,
+     1,
+     false
+    ]
+   ]
+  },
+  "usted": {
+   "7044e3b29581ef8ececca1de6c3938b432b0a74b8726efd83796c538613c62f8": [
+    [
+     1,
+     13,
+     true
+    ]
+   ]
+  }
+ }
+}

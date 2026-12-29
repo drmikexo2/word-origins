@@ -1,0 +1,69 @@
+@charset "UTF-8";
+
+:root { color-scheme: light dark; }
+body {
+    font: 12pt ui-serif;
+    color: CanvasText;
+    margin: 1em 1em 1.5em;
+    padding: .5em 1em;
+}
+/* New Oxford American Dictionary uses these metrics for wrapped body text
+   in both Dictionary and Look Up. Note paragraphs and lists inherit them. */
+.language-entry { font-size: 90%; line-height: 140%; }
+.head { margin: 0 0 .4em; }
+.headword { -webkit-hyphens: auto; font-size: 158%; font-weight: 500; line-height: 150%; }
+.language, .pos, .source { font-family: system-ui; }
+.language, .pos, .meaning, .sense, .source a {
+    color: GrayText;
+    color: -apple-system-secondary-label;
+}
+.language { margin-left: .7em; font-size: 100%; font-weight: 500; }
+.history { margin: .35em 0 .7em 1em; }
+.history p { margin: 0; }
+.history p + p { margin-top: .25em; }
+.history ul { margin: 0; padding-left: 1em; }
+.history li::marker { color: -apple-system-secondary-label; }
+.history p + ul, .history ul + p { margin-top: .3em; }
+.note { margin: 2em 0 .7em; }
+.note h3 {
+    color: -apple-system-secondary-label;
+    font: inherit;
+    font-weight: 600;
+    font-variant: small-caps;
+    text-transform: lowercase;
+    letter-spacing: .03em;
+    margin: 0 0 .5em;
+}
+.note-list h3 {
+    border-bottom: thin solid -apple-system-tertiary-label;
+    padding-bottom: .3em;
+}
+.note-prose {
+    border: 1px solid -apple-system-tertiary-label;
+    border-radius: 1em;
+    padding: .7em 1em;
+    margin-top: .7em;
+}
+.pos {
+    display: block;
+    margin: 0 0 .45em -1em;
+    font-size: 100%;
+    font-weight: 500;
+}
+.term { font-style: italic; }
+.sense { margin-top: .2em; }
+.language-entry + .language-entry {
+    border-top: thin solid -apple-system-tertiary-label;
+    margin-top: .8em;
+    padding-top: .6em;
+}
+.source { margin: .4em 0 0 1em; font-size: .85em; }
+.source a { text-decoration: none; }
+.source a:hover { text-decoration: underline; }
+html.apple_client-panel body { margin: 0; padding: 0 1em; }
+html.apple_client-panel .head { margin-bottom: .15em; }
+html.apple_client-panel .headword { font-size: 120%; line-height: 130%; }
+html.apple_client-panel .history { margin-top: .1em; margin-bottom: .45em; }
+html.apple_client-panel .pos { margin-bottom: .15em; }
+html.apple_client-panel .note-list { margin-top: 1em; }
+html.apple_client-panel .source, html.apple_client-panel .sense { display: none; }

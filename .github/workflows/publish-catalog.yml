@@ -1,0 +1,210 @@
+name: Publish Word Origins Catalog
+
+on:
+  schedule:
+    # Run on the 1st of every month at 10:00 UTC
+    - cron: "0 10 1 * *"
+  workflow_dispatch:
+    inputs:
+      packs:
+        description: "Comma-separated pack IDs (blank = all packs)"
+        required: false
+        default: ""
+      force:
+        description: "Rebuild even if Kaikki source is unchanged"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+env:
+  DDK_REPO: https://github.com/SebastianSzturo/Dictionary-Development-Kit.git
+  DDK_REV: da951eefa536e65d2ec939614cd845e667b5c538
+  KAIKKI_URL: https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      should_build: ${{ steps.check.outputs.should_build }}
+      edition: ${{ steps.stage.outputs.edition }}
+      packs_json: ${{ steps.stage.outputs.packs_json }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check upstream Kaikki extract freshness
+        id: check
+        run: |
+          mkdir -p work
+          OLD_MOD=$(gh release download latest -p catalog.json -O - 2>/dev/null \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('sourceModified',''))" || true)
+          REMOTE_MOD=$(curl --silent --show-error --fail --location --head "$KAIKKI_URL" \
+            | awk -F': ' 'tolower($1)=="last-modified"{gsub("\r",""); print $2}' | tail -n 1)
+          REMOTE_ISO=""
+          if [ -n "$REMOTE_MOD" ]; then
+            REMOTE_ISO=$(python3 -c "import email.utils,sys; print(email.utils.parsedate_to_datetime(sys.argv[1]).isoformat())" "$REMOTE_MOD")
+          fi
+          if [ "${{ inputs.force }}" != "true" ] && [ -n "$OLD_MOD" ] && [ "$OLD_MOD" = "$REMOTE_ISO" ]; then
+            echo "Upstream Kaikki extract unchanged ($REMOTE_ISO). Skipping rebuild."
+            echo "should_build=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          curl --silent --show-error --fail --location --retry 3 --remote-time \
+            --output work/raw-wiktextract-data.jsonl.gz "$KAIKKI_URL"
+          gzip -t work/raw-wiktextract-data.jsonl.gz
+          echo "should_build=true" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Stage packs and compute citation graph
+        id: stage
+        if: steps.check.outputs.should_build == 'true'
+        run: |
+          PACK_ARG=""
+          if [ -n "${{ inputs.packs }}" ]; then
+            PACK_ARG="--packs ${{ inputs.packs }}"
+          fi
+          python3 -m pipeline.catalog_stage work/raw-wiktextract-data.jsonl.gz \
+            --output work/staged $PACK_ARG
+          rm -f work/raw-wiktextract-data.jsonl.gz
+          EDITION=$(date -u +%Y-%m-%d)
+          PACKS_JSON=$(python3 -c "import json; d=json.load(open('work/staged/stage_summary.json')); print(json.dumps(d['activePacks']))")
+          echo "edition=$EDITION" >> "$GITHUB_OUTPUT"
+          echo "packs_json=$PACKS_JSON" >> "$GITHUB_OUTPUT"
+
+      - name: Upload staging metadata for publish
+        if: steps.check.outputs.should_build == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: staged-meta
+          path: |
+            work/staged/citation_graph.json
+            work/staged/stage_summary.json
+          retention-days: 2
+
+      - name: Upload staged SQLite databases for pack builds
+        if: steps.check.outputs.should_build == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: staged-db
+          path: |
+            work/staged/global_targets.sqlite
+            work/staged/stage_summary.json
+            work/staged/staged/
+          retention-days: 2
+
+  build-pack:
+    needs: prepare
+    if: needs.prepare.outputs.should_build == 'true'
+    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        pack_id: ${{ fromJson(needs.prepare.outputs.packs_json) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch pinned Dictionary Development Kit
+        uses: actions/cache@v4
+        id: ddk-cache
+        with:
+          path: work/kit
+          key: ddk-${{ env.DDK_REV }}
+
+      - name: Clone DDK if not cached
+        if: steps.ddk-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p work
+          git clone --quiet "$DDK_REPO" work/kit
+          git -C work/kit checkout --quiet "$DDK_REV"
+
+      - name: Download staged databases
+        uses: actions/download-artifact@v4
+        with:
+          name: staged-db
+          path: work/staged
+
+      - name: Build pack ${{ matrix.pack_id }}
+        run: |
+          find work/staged/staged -name '*.sqlite' ! -name "${{ matrix.pack_id }}.sqlite" -delete
+          arch -x86_64 /usr/bin/true 2>/dev/null || /usr/sbin/softwareupdate --install-rosetta --agree-to-license || true
+          python3 -m pipeline.pack_build "${{ matrix.pack_id }}" \
+            --staged work/staged \
+            --kit work/kit \
+            --output work/dist \
+            --edition "${{ needs.prepare.outputs.edition }}"
+
+      - name: Upload built pack ${{ matrix.pack_id }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pack-${{ matrix.pack_id }}
+          path: |
+            work/dist/word-origins-${{ matrix.pack_id }}.aar
+            work/dist/${{ matrix.pack_id }}.receipt.json
+          retention-days: 2
+
+  publish:
+    needs: [prepare, build-pack]
+    if: needs.prepare.outputs.should_build == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download staged citation graph
+        uses: actions/download-artifact@v4
+        with:
+          name: staged-meta
+          path: work/staged
+
+      - name: Download all built packs
+        uses: actions/download-artifact@v4
+        with:
+          pattern: pack-*
+          merge-multiple: true
+          path: work/dist
+
+      - name: Generate catalog.json
+        run: |
+          TAG="edition-${{ needs.prepare.outputs.edition }}"
+          BASE_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}"
+          python3 -m pipeline.catalog_publish \
+            --receipts work/dist \
+            --citations work/staged/citation_graph.json \
+            --base-url "$BASE_URL" \
+            --output work/dist/catalog.json \
+            --edition "${{ needs.prepare.outputs.edition }}"
+
+      - name: Publish versioned GitHub Release and update latest pointer
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="edition-${{ needs.prepare.outputs.edition }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" work/dist/catalog.json work/dist/*.aar --clobber
+          else
+            gh release create "$TAG" work/dist/catalog.json work/dist/*.aar \
+              --title "Word Origins Edition ${{ needs.prepare.outputs.edition }}" \
+              --notes "Monthly Wiktionary etymology catalog adapted under CC BY-SA 4.0 via Kaikki.org."
+          fi
+
+          # Update rolling 'latest' release containing catalog.json pointing to the immutable edition URLs
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest work/dist/catalog.json --clobber
+          else
+            gh release create latest work/dist/catalog.json \
+              --title "Word Origins Latest Catalog" \
+              --notes "Rolling catalog pointer for the Word Origins Mac app."
+          fi
